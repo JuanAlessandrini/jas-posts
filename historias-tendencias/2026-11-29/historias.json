@@ -1,0 +1,117 @@
+[
+ {
+  "layout": "split",
+  "art": "eq",
+  "trend": "#QatarGP 🏁",
+  "kicker": "Domingo de Fórmula 1",
+  "hook": "Un pit stop dura <em>2 segundos</em>.<br>¿Y tu WhatsApp?",
+  "punch": "Con <b>apiwapp</b> tus clientes reciben respuesta al toque por WhatsApp, aunque estés mirando la carrera.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-29/fotos/foto1.jpg",
+  "credit": "Felix Berger",
+  "fs": 96,
+  "music": {
+   "artist": "Sinny & 7vvch",
+   "title": "Time Back",
+   "why": "Top de TikTok esta semana; el título lo dice todo: recuperar el tiempo que perdés contestando a mano (el drop)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Fútbol de domingo ⚽",
+  "kicker": "Se viene el mercado de pases",
+  "time": "09:30 · 29 nov. 2026",
+  "hook": "Los clubes ya buscan refuerzos para 2027. ¿Y tu empresa? 👀",
+  "punch": "Con <b>jashr</b> encontrás el talento que le falta a tu equipo: búsqueda, filtros y entrevistas en un solo lugar.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-29/fotos/foto2.jpg",
+  "credit": "Markus Spiske",
+  "fs": 62,
+  "music": {
+   "artist": "JADE",
+   "title": "Angel Of My Dreams",
+   "why": "De lo más usado en Reels de noviembre: ideal para «encontré al candidato de mis sueños» (estribillo)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Día del Mate 🧉",
+  "kicker": "Mañana 30/11 es el Día Nacional del Mate",
+  "hook": "La gran grieta: <em>¿dulce o amargo?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Lo que no se discute: con <b>distri</b> tu distribuidora sabe cuánta yerba tiene y cuánta se vende, en tiempo real.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-11-29/fotos/foto3.jpg",
+  "credit": "Lautaro Andreani",
+  "fs": 96,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Mate dulce o amargo?",
+   "options": [
+    "Dulce 🍯",
+    "Amargo 🧉",
+    "Con yuyos 🌿"
+   ]
+  },
+  "music": {
+   "artist": "Noah Preminger & Max Light",
+   "title": "Sunset in Girona",
+   "why": "Instrumental tranquilo que viene subiendo en TikTok: clima de domingo con mate y el negocio ordenado (desde el inicio)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Thanksgiving 🦃",
+  "hook": "Un comerciante da <em>gracias</em> por…",
+  "rows": [
+   {
+    "label": "El cliente que paga a término",
+    "value": "🙏"
+   },
+   {
+    "label": "El sistema que no se cuelga",
+    "value": "🙏"
+   },
+   {
+    "label": "Cargar todo a mano en Excel",
+    "value": "❌",
+    "hot": true
+   }
+  ],
+  "stamp": "Gracias, IA 🤖",
+  "punch": "En JAS <b>automatizamos con IA</b> lo repetitivo de tu negocio. Un motivo más para agradecer.",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-29/fotos/foto4.jpg",
+  "credit": "Anita Austvika",
+  "fs": 78,
+  "music": {
+   "artist": "Diana Ross",
+   "title": "Upside Down",
+   "why": "Tendencia de transiciones con la mano: dar vuelta el negocio, del Excel a mano a todo automatizado (estribillo)."
+  },
+  "photo_style": "full"
+ },
+ {
+  "layout": "titular",
+  "trend": "#EsteFinde 🏡",
+  "bigword": "DOMINGO",
+  "kicker": "Domingo de mirar propiedades en el celu",
+  "hook": "El domingo <em>nadie atiende</em>. Tu web, sí.",
+  "punch": "Con <b>JAS Inmobiliaria</b> tus propiedades están online y las consultas te llegan ordenadas, aunque sea domingo.",
+  "product": "inmobiliaria",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-29/fotos/foto5.jpg",
+  "credit": "Jakub Żerdzicki",
+  "fs": 112,
+  "music": {
+   "artist": "FINNEAS",
+   "title": "My Moon My Man",
+   "why": "Sonido nuevo de Reels para «soft launch» con revelación en el estribillo: perfecto para mostrar la casa nueva."
+  },
+  "photo_style": "top"
+ }
+]
