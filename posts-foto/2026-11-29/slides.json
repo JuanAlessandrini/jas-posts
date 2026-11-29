@@ -1,0 +1,6 @@
+[
+ {"tag":"Negocios","photo":"foto1.jpg","credit":"Homa Appliances","kicker":"Economía","title":"La economía podría dejar atrás la <em>recesión</em>, pero sin colchón","desc":"Tras caer <b>2,8%</b> entre abril y septiembre, las consultoras estiman que 2026 cerraría con un crecimiento menor al 1%.","src":"Infobae","fs":58},
+ {"tag":"Negocios","photo":"foto2.jpg","credit":"Giorgio Trovato","kicker":"Dólar","title":"Los argentinos compraron más de <em>USD 3.000 millones</em> en octubre","desc":"En lo que va del año ya suman <b>USD 26.814 millones</b>, con una brecha cambiaria que llegó a superar el 14%.","src":"Infobae","fs":58},
+ {"tag":"Tecnología","photo":"foto3.jpg","credit":"Avtar Singh","kicker":"IA en la empresa","title":"PCs con <em>ChatGPT preinstalado</em> y USD 100 por puesto para empresas","desc":"Lenovo ya vende equipos con Windows 11 y la app; OpenAI da <b>hasta USD 100 en créditos</b> por usuario en espacios de trabajo.","src":"Infobae","fs":56},
+ {"tag":"Tecnología","photo":"foto4.jpg","credit":"Florian Olivo","kicker":"Ciberseguridad","title":"Hackers robaron tokens y alteraron <em>código de SAP</em> en GitHub","desc":"Usaron <b>credenciales de empleados</b>; SAP restringió permisos, cambió claves de firma y no halló acceso a datos de clientes.","src":"Escudo Digital","fs":58}
+]
