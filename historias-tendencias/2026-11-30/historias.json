@@ -1,0 +1,116 @@
+[
+ {
+  "layout": "titular",
+  "trend": "#DíaDelMate 🧉",
+  "bigword": "RONDA",
+  "kicker": "30/11 · Día Nacional del Mate",
+  "hook": "En la ronda del mate <em>nadie pierde su turno.</em>",
+  "punch": "¿En tu consultorio sí? Con <b>medapp</b> tus pacientes sacan turno online y reciben el recordatorio por WhatsApp.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-30/fotos/foto1.jpg",
+  "credit": "Camila Seves Espasandin",
+  "fs": 108,
+  "music": {
+   "artist": "Harry Styles",
+   "title": "Coming Up Roses",
+   "why": "Sonido de Reels de la semana para montajes de gratitud por lo cotidiano: la ronda de mate y un consultorio que fluye (estribillo)."
+  },
+  "photo_style": "top",
+  "photo_pos": "center 40%"
+ },
+ {
+  "layout": "dato",
+  "trend": "Alerta por calor 🔥",
+  "number": "40°",
+  "label": "y subiendo",
+  "hook": "Con este calor se derrite todo… <em style=\"color:#0B171D\">menos tu stock.</em>",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> sabés qué tenés, qué se vende y qué reponer, en tiempo real. Cero sorpresas en pleno verano.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-30/fotos/foto2.jpg",
+  "credit": "James Day",
+  "fs": 80,
+  "music": {
+   "artist": "The Killers",
+   "title": "Mr. Brightside",
+   "why": "En tendencia en Reels para edits de alta energía: el clásico que no se derrite, como tu distribuidora bien controlada (arranque)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "#CyberMonday 🛒",
+  "kicker": "Hoy es Cyber Monday",
+  "time": "10:15 · 30 nov. 2026",
+  "hook": "Medio mundo comprando online… ¿y tu negocio sigue vendiendo solo por mensaje? 👀",
+  "punch": "Armamos tu <b>e-commerce a medida</b>: catálogo, pagos y stock conectados para que vendas las 24 h, también los lunes.",
+  "product": "e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-30/fotos/foto3.jpg",
+  "credit": "Tim Mossholder",
+  "fs": 56,
+  "music": {
+   "artist": "altego_music",
+   "title": "BEAUTY and a BEAT X COLA (ALTÉGO MIX)",
+   "why": "Audio enérgico que se usa para revelar ofertas y códigos de descuento: pura energía de día de ventas (el drop)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#DíaDelInfluencer 📱",
+  "kicker": "30/11 · Día del Influencer",
+  "hook": "Para tu negocio, <em>¿quién vende más?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Spoiler: un cliente bien atendido te recomienda gratis. Con <b>apiwapp</b> le respondés por WhatsApp al toque.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-11-30/fotos/foto4.jpg",
+  "credit": "Maria",
+  "fs": 96,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Quién le vende más a tu negocio?",
+   "options": [
+    "Un influencer 📱",
+    "Un cliente feliz 😊"
+   ]
+  },
+  "music": {
+   "artist": "Ashe",
+   "title": "Stop the Wedding!",
+   "why": "Audio de «revelación dramática» que las marcas usan para mostrar productos y ventas: ideal para el giro del spoiler (el estribillo)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Resúmenes del año 🎧",
+  "hook": "Todos esperan su resumen del año. <em>¿Y el de tu campo?</em>",
+  "rows": [
+   {
+    "label": "Tu canción más escuchada",
+    "value": "🎧"
+   },
+   {
+    "label": "Lluvias y labores por lote",
+    "value": "🌧️"
+   },
+   {
+    "label": "Lo anotado en un cuaderno",
+    "value": "❌",
+    "hot": true
+   }
+  ],
+  "stamp": "Tu 2026 en el campo 🌾",
+  "punch": "Con <b>agro</b> tenés lotes, lluvias, labores y rindes de toda la campaña en un solo lugar.",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-11-30/fotos/foto5.jpg",
+  "credit": "Noah Klimpel",
+  "fs": 68,
+  "music": {
+   "artist": "Pink Floyd",
+   "title": "Time",
+   "why": "Lo más usado en Reels este mes para edits de antes y después: un año entero de campaña mirado de un vistazo (intro de relojes)."
+  }
+ }
+]
