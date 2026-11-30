@@ -1,0 +1,6 @@
+[
+ {"tag":"Negocios","photo":"foto1.jpg","credit":"Alexander Grey","kicker":"Dólar","title":"La <em>brecha cambiaria</em> bajó al 10% tras tocar su máximo","desc":"Había llegado al <b>14%</b>, el nivel más alto desde la salida del cepo. El mayorista ronda los $1.600 y sube 4,3% en noviembre.","src":"Infobae","fs":60},
+ {"tag":"Negocios","photo":"foto2.jpg","credit":"Giorgos Barazoglou","kicker":"Energía","title":"Hoy se firma <em>Argentina LNG</em>, la mayor inversión del país","desc":"YPF, Eni y XRG sellan <b>US$50.750 millones</b> para exportar GNL desde Vaca Muerta, con hasta 40.000 empleos en la construcción.","src":"Revista Petroquímica","fs":58},
+ {"tag":"Tecnología","photo":"foto3.jpg","credit":"Carlos Muza","kicker":"Software de oficina","title":"Amazon lanza su rival de <em>Word y Excel</em>","desc":"AWS presentó <b>Quick Docs, Sheets y Slides</b>, que importan y exportan archivos de Office. Las pruebas arrancan en diciembre.","src":"Infobae / CNBC","fs":62},
+ {"tag":"Tecnología","photo":"foto4.jpg","credit":"FlyD","kicker":"Ciberseguridad","title":"Adivinaron una <em>contraseña</em> y robaron datos de 190.000 clientes","desc":"Le pasó a la cripto Buda: entraron por la cuenta de un <b>colaborador externo</b> a su sistema contable. Clave: claves fuertes y doble factor.","src":"Infobae","fs":58}
+]
