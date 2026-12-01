@@ -1,0 +1,117 @@
+[
+ {
+  "layout": "titular",
+  "trend": "Ascenso ⚽",
+  "bigword": "SUBIR",
+  "kicker": "Temporada de ascensos",
+  "hook": "Todos festejan el ascenso. <em>¿Y tu negocio cuándo sube de categoría?</em>",
+  "punch": "Dejá las planillas en la B: con un <b>software a medida</b> y automatización con IA tu empresa juega en primera.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-01/fotos/foto4.jpg",
+  "credit": "Julia Taubitz",
+  "fs": 84,
+  "music": {
+   "artist": "Pink Floyd",
+   "title": "Time",
+   "why": "El audio del «antes y después» en Reels: de la planilla a jugar en primera (intro de relojes)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Agente secreto 🕶️",
+  "kicker": "Se confirmó el nuevo agente secreto",
+  "time": "09:07 · 1 dic. 2026",
+  "hook": "Todos hablan del nuevo agente secreto. El de tu negocio atiende WhatsApp las 24 h y nunca deja un mensaje en visto 🕶️",
+  "punch": "Misión cumplida con <b>apiwapp</b>: respuestas automáticas, catálogo y seguimiento de cada cliente por WhatsApp.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-01/fotos/foto1.jpg",
+  "credit": "Anastasia Vityukova",
+  "fs": 52,
+  "music": {
+   "artist": "altego_music",
+   "title": "BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
+   "why": "Audio enérgico de «revelación» en Reels: presentás a tu agente secreto que vende solo (el drop)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Reality de cocina 👨‍🍳",
+  "hook": "En la cocina todo se pesa al gramo. <em>¿Y en tu depósito?</em>",
+  "rows": [
+   {
+    "label": "Ingredientes medidos al gramo",
+    "value": "✅"
+   },
+   {
+    "label": "Emplatado con pinza",
+    "value": "✅"
+   },
+   {
+    "label": "Stock contado “a ojo”",
+    "value": "❌",
+    "hot": true
+   }
+  ],
+  "stamp": "Delantal negro 😬",
+  "punch": "Con <b>distri</b> tu distribuidora controla stock, pedidos y reparto en tiempo real. Nada de improvisar.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-01/fotos/foto2.jpg",
+  "credit": "Duane Mendes",
+  "fs": 66,
+  "music": {
+   "artist": "Royal Symphony Orchestra",
+   "title": "The Blue Danube Waltz",
+   "why": "Sonido viral para mostrar tareas cotidianas con elegancia de ballet: un depósito que funciona como una cocina de alta gama (primeros compases)."
+  },
+  "photo_pos": "center",
+  "photo_style": "full"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Llegó diciembre 🎄",
+  "kicker": "1/12 · Arranca el mes más largo del año",
+  "hook": "Llegó diciembre: <em>¿cómo está tu negocio?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Si vendés a full, que no se te escape ningún pedido: con un <b>e-commerce a medida</b> vendés las 24 h, también en las fiestas.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-01/fotos/foto3.jpg",
+  "credit": "Alexandra",
+  "fs": 92,
+  "sticker": {
+   "type": "encuesta",
+   "question": "Diciembre en tu negocio:",
+   "options": [
+    "A full 🔥",
+    "Pidiendo vacaciones 😴"
+   ]
+  },
+  "music": {
+   "artist": "Michael Bublé",
+   "title": "It's Beginning to Look a Lot like Christmas",
+   "why": "Lo más usado por comercios para vidrieras y temporada de fiestas: arranca el mes de las ventas (estribillo)."
+  }
+ },
+ {
+  "layout": "split",
+  "trend": "Premios de la música 🎶",
+  "art": "eq",
+  "kicker": "Se vienen los premios de la música",
+  "hook": "¿Cuál fue el <em>hit del año</em> de tu negocio?",
+  "punch": "Con <b>distri</b> sabés qué producto vendió más, a quién y cuándo. Tu ranking 2026, en un clic.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-01/fotos/foto5.jpg",
+  "credit": "Jakob Rosen",
+  "fs": 96,
+  "music": {
+   "artist": "Harry Styles",
+   "title": "Coming Up Roses",
+   "why": "El audio de los resúmenes del año mes a mes en Reels: ideal para repasar el ranking de ventas 2026 (estribillo)."
+  }
+ }
+]
