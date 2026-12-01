@@ -1,0 +1,6 @@
+[
+ {"tag":"Negocios","photo":"foto1.jpg","credit":"Arlington Research","kicker":"Empleo","title":"Arranca el <em>FAL</em>, el nuevo fondo para pagar despidos","desc":"Desde hoy las pymes aportan el <b>2,5% de la masa salarial</b> y las grandes empresas el 1%. Los fondos se podrán usar recién a los 12 meses.","src":"Infobae","fs":60},
+ {"tag":"Negocios","photo":"foto2.jpg","credit":"Zoshua Colah","kicker":"Pymes","title":"El <em>RIGI de las pymes</em> suma empresas, pero no la inversión","desc":"Ya hay <b>1.943 pymes</b> que cumplen los requisitos, pero la inversión registrada ronda apenas los u$s 327 millones.","src":"El Cronista","fs":60},
+ {"tag":"Tecnología","photo":"foto3.jpg","credit":"Sasun Bughdaryan","kicker":"Ciberseguridad","title":"La <em>ciberseguridad</em> ya es la mayor preocupación de los CEO","desc":"Según KPMG, el <b>31% de 1.400 líderes</b> la ve como el principal riesgo para crecer, por encima de la economía y la geopolítica.","src":"Ámbito","fs":60},
+ {"tag":"Tecnología","photo":"foto4.jpg","credit":"Mikhail Pushkarev","kicker":"Seguridad móvil","title":"Un <em>spyware</em> estuvo 6 meses en la App Store como app de soporte","desc":"La app MySupport podía <b>rastrear la ubicación y activar el micrófono</b>. Apple la retiró en octubre tras el aviso de investigadores.","src":"Infobae","fs":58}
+]
