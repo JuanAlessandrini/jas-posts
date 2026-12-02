@@ -1,0 +1,117 @@
+[
+ {
+  "layout": "titular",
+  "trend": "Semifinales ⚽",
+  "bigword": "SEMIS",
+  "kicker": "Se vienen las semis del fútbol",
+  "hook": "A la final no se llega <em>de casualidad</em>.",
+  "punch": "Se llega con estadísticas. Con <b>distri</b> ves en tiempo real qué vende cada vendedor, zona y cliente.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-02/fotos/foto1.jpg",
+  "credit": "Chris Bair",
+  "fs": 112,
+  "music": {
+   "artist": "TEMPOREX",
+   "title": "Numbers",
+   "why": "Sonido viral de TikTok este diciembre y el título lo dice todo: a la final se llega con números (el drop)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "Viento sur 🌬️",
+  "number": "−10°",
+  "label": "en 24 h",
+  "hook": "Ayer ventilador, hoy <em style=\"color:#0B171D\">camperita</em>.",
+  "punch": "En el campo el clima cambia en horas. Con <b style=\"color:#0B171D\">agro</b> registrás lluvias, labores y lotes desde el celu.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-02/fotos/foto2.jpg",
+  "credit": "Niklas",
+  "fs": 84,
+  "music": {
+   "artist": "Thundercat",
+   "title": "Them Changes",
+   "why": "Audio de transiciones en tendencia en Reels: perfecto para el «ayer calor / hoy frío» (los primeros compases de bajo)."
+  },
+  "nfs": 330
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Luces navideñas 🎄",
+  "kicker": "La tendencia deco de este diciembre",
+  "hook": "¿Luces cálidas o <em>rojas y verdes</em>?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Lo que nunca pasa de moda: una <b>tienda online a medida</b> que vende las 24 h, también en las fiestas.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-02/fotos/foto3.jpg",
+  "credit": "Michael Pointner",
+  "fs": 92,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué luces ponés este año?",
+   "options": [
+    "Cálidas ✨",
+    "Rojas y verdes 🎄"
+   ]
+  },
+  "music": {
+   "artist": "Mariah Carey",
+   "title": "All I Want for Christmas Is You",
+   "why": "Volvió a explotar en Reels con las «listas de deseos»: arranca la temporada de ventas navideñas (estribillo)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Limpiá el lente 🔍",
+  "hook": "Esperá, que <em>limpio el lente</em> 🔍",
+  "rows": [
+   {
+    "label": "Ventas del mes",
+    "value": "🌫️",
+    "hot": true
+   },
+   {
+    "label": "Stock real del depósito",
+    "value": "🌫️",
+    "hot": true
+   },
+   {
+    "label": "Con un tablero a medida",
+    "value": "✨"
+   }
+  ],
+  "stamp": "Ahora sí se ve 👀",
+  "punch": "Con <b>software a medida</b> e IA tus números se ven nítidos y en tiempo real.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-02/fotos/foto4.jpg",
+  "credit": "Ben Grant",
+  "fs": 84,
+  "music": {
+   "artist": "Gwen Stefani",
+   "title": "What You Waiting For?",
+   "why": "Audio en tendencia para montajes de crecimiento: ¿qué esperás para ver tus números claros? (estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Canastas navideñas 🧺",
+  "kicker": "Arrancó la temporada de canastas",
+  "time": "10:12 · 2 dic. 2026",
+  "hook": "Todos armando canastas navideñas 🧺 Las distribuidoras: respondiendo 300 WhatsApp de pedidos por día 😵",
+  "punch": "Con <b>apiwapp</b> tu WhatsApp toma pedidos, pasa precios y avisa cuándo llega. Solo.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-02/fotos/foto5.jpg",
+  "credit": "LOO CHUN KANG",
+  "fs": 54,
+  "music": {
+   "artist": "Audio viral (funk brasileño)",
+   "title": "Jingle Bell Rock Brazil",
+   "why": "El sonido navideño más usado en TikTok esta semana: diciembre a puro ritmo, como los pedidos (el drop)."
+  }
+ }
+]

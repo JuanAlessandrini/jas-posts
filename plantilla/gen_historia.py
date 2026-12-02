@@ -53,6 +53,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:In
 .ph-hero main,.ph-top main,.ph-split main{justify-content:flex-end;padding-bottom:40px}
 .has-photo h1,.has-photo .kicker,.has-photo .punch{text-shadow:0 3px 22px rgba(0,0,0,.6)}
 .has-photo .kicker{color:#8FF0A8}
+.has-photo .prod{background:rgba(11,23,29,.72)}
 .has-photo header img{background:rgba(11,23,29,.6);padding:12px 18px;border-radius:16px;height:74px}
 .safe{position:absolute;left:72px;right:72px;top:__ST__px;bottom:__SB__px;display:flex;flex-direction:column;z-index:2}
 header{display:flex;align-items:center;justify-content:space-between;padding-top:22px}
