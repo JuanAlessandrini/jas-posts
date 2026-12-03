@@ -1,0 +1,119 @@
+[
+ {
+  "layout": "meme",
+  "trend": "#SpotifyWrapped 🎧",
+  "hook": "Ya viste tu Wrapped. ¿Y el de <em>tu negocio</em>?",
+  "rows": [
+   {
+    "label": "Tu producto más vendido",
+    "value": "❓",
+    "hot": true
+   },
+   {
+    "label": "Tu cliente del año",
+    "value": "❓",
+    "hot": true
+   },
+   {
+    "label": "Tu mejor mes (con distri)",
+    "value": "📈"
+   }
+  ],
+  "stamp": "Con distri lo sabés 📊",
+  "punch": "Con <b>distri</b> ves las ventas de tu distribuidora en tiempo real, todo el año.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-03/fotos/foto1.jpg",
+  "credit": "Jakob Rosen",
+  "fs": 76,
+  "music": {
+   "artist": "Harry Styles",
+   "title": "Coming Up Roses",
+   "why": "Es el audio del trend «resumen mes a mes del año» en Reels: ideal para el Wrapped de tu negocio (estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Día del Médico 🩺",
+  "kicker": "Hoy, 3 de diciembre",
+  "time": "09:15 · 3 dic. 2026",
+  "hook": "Feliz día a quienes atienden 30 pacientes y encima contestan 50 WhatsApp para reprogramar turnos 🩺",
+  "punch": "Con <b>medapp</b> los turnos, recordatorios e historias clínicas se ordenan solos. Ustedes, a lo importante 💚",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-03/fotos/foto2.jpg",
+  "credit": "Immo Wegmann",
+  "fs": 54,
+  "music": {
+   "artist": "Layup",
+   "title": "Who You Share It With",
+   "why": "Es el sonido de los posteos de agradecimiento en Reels (+1 M de videos): justo para saludar a los médicos (arranque)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Final Copa Argentina 🏆",
+  "bigword": "FINAL",
+  "kicker": "Anoche se definió la copa",
+  "hook": "Las copas se ganan con <em>el equipo correcto</em>.",
+  "punch": "En tu empresa, el fichaje lo hacemos nosotros: con <b>jashr</b> encontrás el talento que te falta.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-03/fotos/foto3.jpg",
+  "credit": "Izuddin Helmi Adnan",
+  "fs": 108,
+  "music": {
+   "artist": "Daryl Hall & John Oates",
+   "title": "You Make My Dreams (Come True)",
+   "why": "Viral en Reels (casi 1 M de videos) y con energía de campeón: el equipo que hace realidad los objetivos (estribillo)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Billeteras → bancos 🏦",
+  "kicker": "Las billeteras virtuales ya son bancos",
+  "hook": "¿Y a vos <em>cómo te pagan</em> tus clientes?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Sea como sea: un <b>e-commerce o app a medida</b> cobra con todos los medios y concilia solo.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-03/fotos/foto4.jpg",
+  "credit": "Jakub Żerdzicki",
+  "fs": 88,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cómo te pagan más tus clientes?",
+   "options": [
+    "Transferencia 💸",
+    "QR / billetera 📱",
+    "Tarjeta 💳",
+    "Efectivo 💵"
+   ]
+  },
+  "music": {
+   "artist": "Sabrina Carpenter",
+   "title": "white xmas",
+   "why": "Es el audio que usan los comercios para promos y sorteos de diciembre en Reels: clima de ventas navideñas (estribillo)."
+  }
+ },
+ {
+  "layout": "split",
+  "art": "rings",
+  "trend": "#NuevaFotoDePerfil 📸",
+  "kicker": "Foto nueva, vibra nueva",
+  "hook": "Cambiaste la foto de perfil. ¿<em>Tu web</em> cuándo?",
+  "punch": "Si tu sitio sigue igual que en 2015, te armamos una <b>web o app a medida</b> que venda de verdad.",
+  "product": "web y apps",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-03/fotos/foto5.jpg",
+  "credit": "Doug Bagg",
+  "fs": 96,
+  "music": {
+   "artist": "Madonna",
+   "title": "Vogue",
+   "why": "Audio en subida en Reels esta semana y el «Strike a pose» es perfecto para una foto (y una web) renovada (el «Strike a pose»)."
+  },
+  "photo_pos": "center 22%"
+ }
+]
