@@ -1,0 +1,113 @@
+[
+ {
+  "layout": "titular",
+  "trend": "Día de la Publicidad 📣",
+  "bigword": "PUBLICIDAD",
+  "kicker": "Hoy, 4 de diciembre",
+  "hook": "La publicidad trae clientes. ¿<em>Tu web</em> los atiende?",
+  "punch": "Con un <b>e-commerce a medida</b>, el que llega por un anuncio compra en 3 clics, de día o de noche.",
+  "product": "e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-04/fotos/foto1.jpg",
+  "credit": "Carl Tronders",
+  "fs": 100,
+  "music": {
+   "artist": "Thundercat",
+   "title": "Them Changes",
+   "why": "Es el audio de las vidrieras de producto en Reels: ideal para mostrar una tienda online que vende sola (arranque con el bajo)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "#Bitcoin 🎢",
+  "number": "-24%",
+  "label": "bitcoin en<br>noviembre",
+  "nfs": 250,
+  "hook": "Si tus precios se mueven así, <em style=\"color:#0B171D\">chau Excel</em>.",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> cambiás la lista de precios una vez y todos tus vendedores la ven al instante.",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-04/fotos/foto2.jpg",
+  "credit": "Jonny Gios",
+  "fs": 72,
+  "music": {
+   "artist": "Commodores",
+   "title": "Easy",
+   "why": "Se usa en Reels para el «todo bajo control» aunque el mundo se mueva: así se vive la suba y baja de precios con distri (estribillo «easy like Sunday morning»)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Recaps del año 🎧",
+  "kicker": "Ya salió tu resumen musical 2026",
+  "hook": "Ahora mirá <em>el recap de tu oficina</em> 👀",
+  "rows": [
+   {
+    "label": "Horas copiando datos a mano",
+    "value": "❓",
+    "hot": true
+   },
+   {
+    "label": "Horas que te ahorra la IA",
+    "value": "🤖"
+   }
+  ],
+  "stamp": "2027 en automático ⚡",
+  "punch": "Esas tareas que se repiten todo el año las <b>automatizamos con IA</b>. Vos, a lo que suma.",
+  "product": "automatización con IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-04/fotos/foto3.jpg",
+  "credit": "Yen Vu",
+  "fs": 76,
+  "music": {
+   "artist": "Natasha Bedingfield",
+   "title": "These Words (remix)",
+   "why": "El remix es el audio de los resúmenes de fin de año en Reels: pega con el «recap» de tu negocio (estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "#HappyJinDay 🎂",
+  "kicker": "Hoy el fandom k-pop está de cumple",
+  "time": "09:30 · 4 dic. 2026",
+  "hook": "Millones de fans saludan a su ídolo por su cumple 🎂 ¿Vos saludás a tus clientes en el suyo?",
+  "punch": "Con <b>apiwapp</b> el saludo (y el cupón de regalo) sale solo por WhatsApp, justo ese día 💚",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-04/fotos/foto4.jpg",
+  "credit": "Aneta Pawlik",
+  "fs": 56,
+  "music": {
+   "artist": "Coldplay",
+   "title": "Yellow",
+   "why": "Es el «hola, diciembre» oficial de Reels y su «look at the stars, look how they shine for you» es un saludo perfecto para el cliente (estribillo)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Finde XXL 🏞️",
+  "kicker": "Del sábado 5 al martes 8",
+  "hook": "4 días libres. ¿<em>Vos qué hacés</em>?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "¿Tenés inmobiliaria? Con <b>JAS Inmobiliaria</b> tus alquileres temporarios se consultan y reservan solos.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-04/fotos/foto5.jpg",
+  "credit": "Maryna Yanul",
+  "fs": 96,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué hacés el finde XXL?",
+   "options": [
+    "Escapada 🏞️",
+    "Laburo igual 💻",
+    "Pileta y asado 🔥"
+   ]
+  },
+  "music": {
+   "artist": "Steve Lacy",
+   "title": "Oh Yeah",
+   "why": "Es el audio de las «side quests» de fin de año en Reels: la escapada del finde largo (y el negocio que sigue andando) (estribillo)."
+  }
+ }
+]
