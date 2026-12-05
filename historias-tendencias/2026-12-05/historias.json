@@ -1,0 +1,114 @@
+[
+ {
+  "layout": "dato",
+  "trend": "#AbuDhabiGP 🏁",
+  "number": "2s",
+  "label": "dura una<br>parada en boxes",
+  "nfs": 330,
+  "hook": "¿Y tu WhatsApp cuánto tarda en <em style=\"color:#0B171D\">responder</em>?",
+  "punch": "Con <b style=\"color:#0B171D\">apiwapp</b> tu cliente recibe respuesta, precios y catálogo al instante. Sin boxes eternos.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-05/fotos/foto1.jpg",
+  "credit": "Benjamin Szabo",
+  "fs": 76,
+  "music": {
+   "artist": "TEMPOREX",
+   "title": "Numbers",
+   "why": "Uno de los audios más usados de diciembre: su beat hipnótico acompaña una placa de puro dato y velocidad (el drop)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Calor finde largo 🥵",
+  "bigword": "CALOR",
+  "kicker": "Hasta 35° y pocas lluvias",
+  "hook": "El sol aprieta. Que <em>tus números</em> no se quemen.",
+  "punch": "Con <b>agro</b> registrás lluvias, labores y costos por lote desde el celu, aunque haga 35° a la sombra.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-05/fotos/foto2.jpg",
+  "credit": "Hannah Shedrow",
+  "fs": 104,
+  "music": {
+   "artist": "Harry Styles",
+   "title": "Coming Up Roses",
+   "why": "Es el audio de los «resúmenes del año» en Reels; su clima de algo que crece y florece va con la campaña bien llevada (estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Semis del Clausura ⚽",
+  "kicker": "Domingo de semifinales",
+  "time": "09:15 · 5 dic. 2026",
+  "hook": "4 equipos, una final. ¿Tus vendedores saben cómo van? ⚽",
+  "punch": "Con <b>distri</b> ves pedidos, cobranzas y el ranking de cada vendedor en tiempo real.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-05/fotos/foto3.jpg",
+  "credit": "Kajetan Sumila",
+  "fs": 60,
+  "music": {
+   "artist": "Zay",
+   "title": "Huss Huss Huss",
+   "why": "Es el sonido viral del «modo concentrado» antes de entrenar: equipo enfocado antes del partido y de cerrar el mes (el arranque con el cántico)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Arbolito 🎄",
+  "kicker": "¿El 1° o el 8 de diciembre?",
+  "hook": "¿Ya armaste <em>el arbolito</em>? 🎄",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "¿Y tu tienda online ya está armada para las fiestas? Con un <b>e-commerce a medida</b> vendés las 24 h.",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-05/fotos/foto4.jpg",
+  "credit": "Jasmin Friesen",
+  "fs": 96,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Ya armaste el arbolito?",
+   "options": [
+    "Sí, ya brilla 🎄",
+    "Lo armo el 8 ✨",
+    "Este año no 😅"
+   ]
+  },
+  "music": {
+   "artist": "Wham!",
+   "title": "Last Christmas",
+   "why": "Top de Reels de esta semana para preparativos y humor navideño; arranca la temporada de ventas de fin de año (intro + estribillo)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Día del Voluntariado 🤝",
+  "kicker": "Hoy, 5 de diciembre",
+  "hook": "Hay gente que da todo <em>sin que se lo pidan</em> 🙌",
+  "rows": [
+   {
+    "label": "Leer 300 CVs a mano",
+    "value": "😵",
+    "hot": true
+   },
+   {
+    "label": "Encontrar a los que se ponen la camiseta",
+    "value": "🎯"
+   }
+  ],
+  "stamp": "Así se arma un equipo 💪",
+  "punch": "Con <b>jashr</b> filtrás postulantes y llegás rápido a la gente que suma de verdad.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-05/fotos/foto5.jpg",
+  "credit": "Sierra Koder",
+  "fs": 76,
+  "music": {
+   "artist": "Avril Lavigne",
+   "title": "I'm With You",
+   "why": "Tendencia «slow-motion moment» de diciembre; su «estoy con vos» habla de compromiso, justo lo que buscás en tu equipo (estribillo)."
+  }
+ }
+]
