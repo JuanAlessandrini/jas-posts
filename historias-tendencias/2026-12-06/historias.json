@@ -1,0 +1,115 @@
+[
+ {
+  "layout": "titular",
+  "trend": "HOY JUEGA ⚽",
+  "bigword": "PENALES",
+  "kicker": "Domingo de semifinales",
+  "hook": "Que <em>tu stock</em> no se defina por penales ⚽",
+  "punch": "Con <b>distri</b> sabés qué tenés, qué falta y qué pedir antes de que suene el silbato.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-06/fotos/foto1.jpg",
+  "credit": "Rick Barrett",
+  "fs": 92,
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Training Season (Live from the Royal Albert Hall)",
+   "why": "Top de Reels esta semana; 'temporada de entrenamiento' = equipo de ventas que llega preparado al partido (el estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "#AbuDhabiGP 🏁",
+  "kicker": "Última carrera del año",
+  "time": "10:05 · 6 dic. 2026",
+  "hook": "Los pilotos miran datos en cada curva. ¿Tu negocio va a ojo? 🏁",
+  "punch": "Con <b>automatización e IA</b> a medida tenés tus números en vivo y alertas antes de cada curva.",
+  "product": "IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-06/fotos/foto2.jpg",
+  "credit": "Avenir Visuals",
+  "fs": 60,
+  "music": {
+   "artist": "Daryl Hall & John Oates",
+   "title": "You Make My Dreams (Come True)",
+   "why": "Casi un millón de Reels esta semana; buena onda de 'objetivo cumplido' para cerrar la temporada (el arranque con el riff)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "Resúmenes del año 🎧",
+  "number": "2026",
+  "label": "tu año<br>en números",
+  "nfs": 250,
+  "hook": "Todos comparten su resumen musical. ¿Y el de <em style=\"color:#0B171D\">tu consultorio</em>?",
+  "punch": "Con <b style=\"color:#0B171D\">medapp</b> ves turnos, pacientes y ausencias del año en un toque.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-06/fotos/foto3.jpg",
+  "credit": "Adhitya Sibikumar",
+  "fs": 70,
+  "music": {
+   "artist": "Natasha Bedingfield",
+   "title": "These Words (remix)",
+   "why": "El audio de los 'resúmenes bonitos' en Reels esta semana: ideal para un balance del año (estribillo)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#BuenDomingo ☀️",
+  "kicker": "Domingo, 6 de diciembre",
+  "hook": "¿Qué plan tiene <em>tu domingo</em>? ☀️",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Mientras descansás, <b>apiwapp</b> responde tu WhatsApp: precios, horarios y pedidos, también los domingos.",
+  "product": "apiwapp",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-06/fotos/foto4.jpg",
+  "credit": "Marek Mucha",
+  "fs": 96,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué plan tiene tu domingo?",
+   "options": [
+    "Asado 🔥",
+    "Siesta 😴",
+    "Laburo 💻"
+   ]
+  },
+  "music": {
+   "artist": "Commodores",
+   "title": "Easy",
+   "why": "En subida para 'procesos tranquilos'; su 'easy like Sunday morning' es el domingo con el WhatsApp atendido solo (estribillo)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Fin de capítulo 🎮",
+  "kicker": "Termina la temporada gamer",
+  "hook": "Se cierra un capítulo y <em>arranca otro</em> 🎮",
+  "rows": [
+   {
+    "label": "Arrancar 2027 con planillas y papelitos",
+    "value": "😩",
+    "hot": true
+   },
+   {
+    "label": "Arrancar 2027 con tu propia app",
+    "value": "🚀"
+   }
+  ],
+  "stamp": "Nivel desbloqueado 🔓",
+  "punch": "Hacemos la <b>app</b> o el <b>e-commerce</b> a medida para que tu negocio pase de nivel.",
+  "product": "apps a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-06/fotos/foto5.jpg",
+  "credit": "Phil Strahl",
+  "fs": 80,
+  "music": {
+   "artist": "Charli xcx",
+   "title": "Boom Clap",
+   "why": "Uno de los audios en auge de la semana; su energía pop acompaña el 'nuevo nivel' para arrancar el año (el 'boom clap')."
+  }
+ }
+]
