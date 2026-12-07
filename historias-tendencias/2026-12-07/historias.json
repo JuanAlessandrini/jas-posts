@@ -1,0 +1,116 @@
+[
+ {
+  "layout": "dato",
+  "trend": "Semis del Clausura ⚽",
+  "number": "6-1",
+  "label": "goleada<br>de domingo",
+  "nfs": 270,
+  "hook": "Para golear hay que <em style=\"color:#0B171D\">saber dónde atacar</em> ⚽",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> ves qué cliente compra, qué zona rinde y qué vendedor va al frente.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-07/fotos/foto1.jpg",
+  "credit": "Jerome",
+  "photo_pos": "center 88%",
+  "fs": 76,
+  "music": {
+   "artist": "Justice, Tame Impala & SZA",
+   "title": "Flower In A Hurricane",
+   "why": "El audio más usado en Reels esta semana; su subidón acompaña la idea de equipo que golea con datos (el drop del estribillo)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Finde XL 🏖️",
+  "kicker": "Lunes 7 · día no laborable",
+  "hook": "Finde de 4 días: <em>¿hoy laburás?</em> 🏖️",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Si estás en la hamaca, <b>apiwapp</b> atiende tu WhatsApp: responde precios, horarios y toma pedidos.",
+  "product": "apiwapp",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-07/fotos/foto2.jpg",
+  "credit": "Tobias Tullius",
+  "fs": 90,
+  "sticker": {
+   "type": "encuesta",
+   "question": "Finde XL: ¿hoy laburás?",
+   "options": [
+    "Sí, a full 💻",
+    "No, hamaca 🏖️",
+    "Medio día 🤫"
+   ]
+  },
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Go Easy (from GTA VI: The Album)",
+   "why": "Top 10 de Reels esta semana; el 'go easy' es justo el lunes tranqui mientras el negocio sigue atendiendo (estribillo)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "8 de diciembre 🎄",
+  "bigword": "ARBOLITO",
+  "kicker": "Mañana se arma el arbolito",
+  "hook": "Armás el arbolito. <em>¿Y tu tienda online?</em> 🎄",
+  "punch": "Hacemos tu <b>e-commerce</b> a medida para vender en las fiestas las 24 horas, con stock y cobros online.",
+  "product": "e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-07/fotos/foto3.jpg",
+  "credit": "G",
+  "fs": 86,
+  "music": {
+   "artist": "Mariah Carey",
+   "title": "All I Want for Christmas Is You",
+   "why": "Vuelve al top de Reels cada diciembre; abre la temporada de ventas navideñas (el arranque lento y el 'I just want you')."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "#TuiterWrapped 🎁",
+  "kicker": "Todos comparten su resumen del año",
+  "time": "09:30 · 7 dic. 2026",
+  "hook": "Mi Wrapped 2026: 1.240 ha, 3 lotes récord y 0 cuadernos perdidos 🌾",
+  "punch": "Con <b>agro</b> tenés el resumen de tu campaña listo: lluvias, labores, insumos y rindes por lote.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-07/fotos/foto4.jpg",
+  "credit": "Red Zeppelin",
+  "fs": 56,
+  "music": {
+   "artist": "Mr Wan",
+   "title": "Bloom",
+   "why": "Uno de los audios que más está despegando en Reels; 'florecer' va con una campaña que cierra con buenos rindes."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "#BuenLunes con 30° 🥵",
+  "kicker": "El día más caluroso de la semana",
+  "hook": "Con 30°, <em>nadie quiere hacer fila</em> 🥵",
+  "rows": [
+   {
+    "label": "Llamar al consultorio y esperar en la sala",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Sacar el turno online desde la reposera",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Turno en 30 seg ✅",
+  "punch": "Con <b>medapp</b> tus pacientes reservan solos y vos llegás al verano con la agenda ordenada.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-07/fotos/foto5.jpg",
+  "credit": "DaYsO",
+  "fs": 84,
+  "music": {
+   "artist": "Sia",
+   "title": "Snowman",
+   "why": "En el top de Reels esta semana; el contraste de un tema helado con 30° le da el guiño gracioso (estribillo 'below zero')."
+  }
+ }
+]
