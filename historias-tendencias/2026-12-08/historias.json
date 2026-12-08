@@ -1,0 +1,112 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Preventa 🎟️",
+  "kicker": "Mañana 13 h · se agota en minutos",
+  "hook": "Preventa mañana: <em>¿llegás a la entrada?</em> 🎟️",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Si tu web se cae cuando todos quieren comprar, perdés ventas. Hacemos <b>e-commerce</b> a medida que aguanta la demanda.",
+  "product": "e-commerce",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-08/fotos/foto1.jpg",
+  "credit": "Samuel Regan-Asante",
+  "fs": 88,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cómo te va en las preventas?",
+   "options": [
+    "Entro al toque ⚡",
+    "Fila eterna 😩",
+    "Ni lo intento 🙈"
+   ]
+  },
+  "music": {
+   "artist": "Charli XCX",
+   "title": "Boom Clap",
+   "why": "Uno de los audios que más crece en Reels esta semana; el 'boom clap' es la explosión de ventas cuando abre la preventa (estribillo)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "Final del Clausura ⚽",
+  "number": "4",
+  "label": "goles en<br>una noche",
+  "nfs": 290,
+  "hook": "Un póker así no es suerte: <em style=\"color:#0B171D\">es el fichaje justo</em> ⚽",
+  "punch": "Con <b style=\"color:#0B171D\">jashr</b> encontrás el talento que tu equipo necesita, filtrado y listo para entrevistar.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-08/fotos/foto2.jpg",
+  "credit": "Daria Andriianova",
+  "fs": 80,
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Training Season (Live from the Royal Albert Hall)",
+   "why": "En el top 15 de Reels esta semana; la letra va de buscar a alguien que ya esté listo: búsqueda de talento pura (estribillo)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Lluvia en Córdoba 🌧️",
+  "bigword": "MILÍMETROS",
+  "kicker": "Martes 8 · llovizna en Córdoba",
+  "hook": "Llueve en el feriado: <em>¿cuántos mm cayeron en tu campo?</em> 🌧️",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 360,
+  "punch": "Con <b>agro</b> registrás la lluvia de cada lote y tenés el historial de toda la campaña.",
+  "product": "agro",
+  "cta": "Respondé en la cajita 👆",
+  "photo": "historias-tendencias/2026-12-08/fotos/foto3.jpg",
+  "credit": "JEaLiFe Pictures",
+  "fs": 82,
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Cuántos mm cayeron en tu campo?"
+  },
+  "music": {
+   "artist": "Justice, Tame Impala & SZA",
+   "title": "Flower In A Hurricane",
+   "why": "El audio n.º 1 de Reels esta semana; 'flor en un huracán' es el cultivo que crece con la lluvia (drop del estribillo)."
+  },
+  "photo_style": "full"
+ },
+ {
+  "layout": "split",
+  "trend": "Feriado 8D 📦",
+  "art": "bars",
+  "kicker": "Hoy feriado · mañana se repone",
+  "hook": "Hoy descansás. <em>Mañana todos te piden a la vez</em> 📦",
+  "punch": "Con <b>distri</b> tus preventistas cargan los pedidos en la app y el depósito los arma sin errores.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-08/fotos/foto4.jpg",
+  "credit": "Ruchindra Gunasekara",
+  "fs": 84,
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Go Easy (from GTA VI: The Album)",
+   "why": "Top 15 de Reels esta semana; 'go easy' es el miércoles post-feriado tranqui porque los pedidos ya están ordenados (estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "#BuenMartes ☔",
+  "kicker": "Feriado, lluvia y celular en mano",
+  "time": "10:15 · 8 dic. 2026",
+  "hook": "Feriado + lluvia = maratón de mirar casas para las vacaciones 🏡☔",
+  "punch": "Con <b>JAS Inmobiliaria</b> tus propiedades se ven con fotos y ficha completa, y las consultas te llegan directo al WhatsApp.",
+  "product": "inmobiliaria",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-08/fotos/foto5.jpg",
+  "credit": "Suhyeon Choi",
+  "fs": 58,
+  "music": {
+   "artist": "Wham!",
+   "title": "Last Christmas (Instrumental)",
+   "why": "Top 5 de Reels esta semana; clima de fiestas y vacaciones que se vienen, ideal para buscar dónde pasarlas (intro)."
+  }
+ }
+]

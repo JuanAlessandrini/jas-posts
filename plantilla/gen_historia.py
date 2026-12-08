@@ -17,7 +17,7 @@ historias.json: lista de objetos. Campos comunes:
            "hero" (foto protagonista, texto abajo), "top" (foto arriba que se funde),
            "split" (foto arriba con corte diagonal). Default según layout.
 Campos por layout:
-  titular: bigword (palabra gigante de fondo)
+  titular: bigword (palabra gigante de fondo); también acepta sticker_slot (+ sticker_hint, slot_h)
   tweet:   time (ej. "11:42 · 22 nov. 2026")
   meme:    rows [{label, value, hot}] (comparación), stamp (sticker girado)
   encuesta: options [{text, pct}] (encuesta simulada), o bien sticker_slot: true (+ sticker_hint, slot_h)
@@ -89,6 +89,12 @@ def prod_tag(s):
         return ""
     return f'<div class="prod">Solución JAS <b>{s["product"]}</b></div>'
 
+def slot_box(s):
+    """Espacio vacío para el sticker interactivo REAL de Instagram (encuesta/pregunta/quiz/slider) que se agrega a mano."""
+    hint = s.get("sticker_hint", "Votá acá 👇")
+    return f"""<div style="margin:44px 0 40px"><div style="font-weight:800;font-size:34px;color:#7CE395;text-shadow:0 2px 14px rgba(0,0,0,.6)">{hint}</div>
+      <div style="height:{s.get('slot_h',380)}px;margin-top:18px"></div></div>"""
+
 # ---------------- layouts ----------------
 
 def L_titular(s, rnd):
@@ -101,6 +107,11 @@ def L_titular(s, rnd):
     deco = f"""<div class="deco">{conf}
     <div style="position:absolute;left:-40px;top:1600px;font-weight:900;font-size:300px;letter-spacing:-12px;color:transparent;
       -webkit-text-stroke:3px rgba(124,227,149,.16);white-space:nowrap;transform:rotate(-8deg)">{word}</div></div>"""
+    if s.get("sticker_slot"):  # hueco libre para un sticker real (pregunta/quiz/slider) en vez de la barra y el producto
+        main = f"""<div class="kicker">{s.get('kicker','')}</div>
+    <h1 style="font-size:{s.get('fs',124)}px">{s['hook']}</h1>{slot_box(s)}
+    <div class="punch">{s['punch']}</div>"""
+        return deco, main
     main = f"""<div class="kicker">{s.get('kicker','')}</div>
     <h1 style="font-size:{s.get('fs',124)}px">{s['hook']}</h1><div class="bar"></div>
     <div class="punch">{s['punch']}</div>{prod_tag(s)}"""
@@ -165,10 +176,7 @@ def L_encuesta(s, rnd):
           <div style="position:relative;display:flex;justify-content:space-between;align-items:center;height:100%;padding:0 32px;font-size:36px;font-weight:800;color:#0B171D">
           <span>{o['text']}</span><span>{o['pct']}%</span></div></div>"""
     if s.get("sticker_slot"):
-        # espacio vacío para el sticker interactivo REAL de Instagram (encuesta/pregunta/quiz) que se agrega a mano
-        hint = s.get("sticker_hint", "Votá acá 👇")
-        box = f"""<div style="margin:44px 0 40px"><div style="font-weight:800;font-size:34px;color:#7CE395;text-shadow:0 2px 14px rgba(0,0,0,.6)">{hint}</div>
-      <div style="height:{s.get('slot_h',380)}px;margin-top:18px"></div></div>"""
+        box = slot_box(s)
     else:
         box = f"""<div style="background:#fff;border-radius:36px;padding:36px 36px 40px;margin:52px 0 48px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:rotate(1.5deg)">
       <div style="text-align:center;font-weight:900;font-size:30px;letter-spacing:2px;color:#349D9E">ENCUESTA</div>{opts}</div>"""
