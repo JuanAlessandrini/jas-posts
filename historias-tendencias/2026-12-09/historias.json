@@ -1,0 +1,112 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "#MirameElArbolito 🎄",
+  "kicker": "Pasó el 8D · ¿y el tuyo?",
+  "hook": "¿Ya armaste el <em>arbolito</em>? 🎄",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "El arbolito se arma una vez; las compras de fiestas pasan todo diciembre. Hacemos tu <b>e-commerce</b> a medida.",
+  "product": "e-commerce",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-09/fotos/foto1.jpg",
+  "credit": "Julia Blumberg",
+  "fs": 100,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Ya armaste el arbolito?",
+   "options": [
+    "Sí, el 8 🎄",
+    "Esta semana 😅",
+    "Ni pienso 🙅"
+   ]
+  },
+  "music": {
+   "artist": "Global Genius",
+   "title": "Deck The Halls (Jazz)",
+   "why": "El audio navideño más usado en Reels (casi 1 M de videos de armar el árbol); jazz de temporada alta de ventas (intro)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Boom de la IA 🤖",
+  "bigword": "IA",
+  "kicker": "Todo X hablando de IA",
+  "hook": "Todos hablan de IA. <em>¿Tu negocio ya la usa?</em> 🤖",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 360,
+  "punch": "Armamos <b>automatizaciones con IA</b> a medida para las tareas repetitivas que hoy te comen el día.",
+  "product": "IA",
+  "cta": "Respondé en la cajita 👆",
+  "photo": "historias-tendencias/2026-12-09/fotos/foto2.jpg",
+  "credit": "Bayu Syaits",
+  "fs": 92,
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Qué tarea te gustaría automatizar?"
+  },
+  "music": {
+   "artist": "Daryl Hall & John Oates",
+   "title": "You Make My Dreams (Come True)",
+   "why": "Casi 1 M de Reels esta semana; la IA que hace realidad el sueño de delegar lo repetitivo (estribillo)."
+  },
+  "photo_style": "full"
+ },
+ {
+  "layout": "dato",
+  "trend": "Noche de Champions ⚽",
+  "number": "90'",
+  "label": "de estadísticas<br>en vivo",
+  "nfs": 300,
+  "hook": "Ellos tienen datos en vivo. <em style=\"color:#0B171D\">¿Y tus ventas?</em> ⚽",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> ves pedidos, cobranzas y ranking de vendedores en tiempo real, desde el celular.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-09/fotos/foto3.jpg",
+  "credit": "George Chatzhmhtrou",
+  "fs": 84,
+  "music": {
+   "artist": "ALTÉGO",
+   "title": "DROP IT LIKE IT'S HOT x STAYIN' ALIVE",
+   "why": "Mashup en subida en Reels; puro subidón de partido grande y 'stayin' alive': tu negocio vivo con números al día (drop)."
+  }
+ },
+ {
+  "layout": "split",
+  "trend": "Mercado de pases 🔁",
+  "art": "rings",
+  "kicker": "Se arma el plantel 2027",
+  "hook": "Los clubes salen a buscar refuerzos. <em>¿Y tu empresa?</em>",
+  "punch": "Con <b>jashr</b> publicás la búsqueda, filtrás candidatos y llegás a la entrevista con los mejores.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-09/fotos/foto4.jpg",
+  "credit": "Max Zindel",
+  "fs": 92,
+  "music": {
+   "artist": "Layup",
+   "title": "Who You Share It With",
+   "why": "Más de 1 M de Reels; el éxito vale por el equipo con el que lo compartís: armar el plantel justo (estribillo)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Pedido de show 🎤",
+  "kicker": "Los fans piden fecha en Argentina",
+  "time": "08:45 · 9 dic. 2026",
+  "hook": "Fans pidiendo show a los gritos 🎤 Tus clientes, pidiendo precio por WhatsApp 📱 ¿Les contestás?",
+  "punch": "Con <b>apiwapp</b> respondés al toque, mandás difusiones y no se te pierde ninguna consulta.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-09/fotos/foto5.jpg",
+  "credit": "Marcel Strauß",
+  "fs": 56,
+  "music": {
+   "artist": "Commodores",
+   "title": "Easy",
+   "why": "En tendencia para videos de 'proceso tranqui'; responder clientes se vuelve 'easy like Sunday morning' (estribillo)."
+  }
+ }
+]
