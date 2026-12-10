@@ -1,0 +1,6 @@
+[
+ {"tag": "Negocios", "photo": "photos/p1.jpg", "credit": "Timelab", "kicker": "Comercio exterior", "title": "Exportadores pyme podrán usar su <em>IVA</em> para pagar importaciones", "desc": "Desde el 11 de enero, las mipymes podrán aplicar <b>el 100%</b> de sus devoluciones de IVA aprobadas; el resto, hasta un 40%.", "src": "Infobae / ARCA"},
+ {"tag": "Negocios", "photo": "photos/p2.jpg", "credit": "Simon Kadula", "kicker": "Actividad económica", "title": "La industria creció en el mes pero sigue <em>abajo</em> contra 2025", "desc": "Según el INDEC, en octubre subió 0,7% mensual pero cayó <b>2,7% interanual</b>; la construcción bajó 3,2% interanual.", "src": "Infobae / INDEC"},
+ {"tag": "Tecnología", "photo": "photos/p3.jpg", "credit": "Nakul", "kicker": "Agentes de IA", "title": "NVIDIA y Perplexity llevan los <em>agentes de IA</em> a tu compu", "desc": "Perplexity Computer corre en la nube o en PC con GPU RTX. En pruebas internas de NVIDIA superó <b>2 millones de sesiones</b>.", "src": "Infobae"},
+ {"tag": "Tecnología", "photo": "photos/p4.jpg", "credit": "Theme Photos", "kicker": "Diseño con IA", "title": "Nano Banana 3 separa imágenes en <em>capas</em> editables", "desc": "La IA de Google divide una imagen en 3 a 6 capas PNG y por API cuesta desde <b>US$0,034 por imagen</b>, 4 veces menos que la Pro.", "src": "Infobae"}
+]
