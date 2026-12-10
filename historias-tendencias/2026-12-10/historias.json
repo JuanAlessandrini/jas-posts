@@ -1,0 +1,122 @@
+[
+ {
+  "layout": "tweet",
+  "trend": "Lo más buscado 🔎",
+  "kicker": "Salió el ranking de búsquedas 2026",
+  "time": "09:40 · 10 dic. 2026",
+  "hook": "La pregunta del año: «¿a qué hora juega Argentina?» ⚽ La de tus clientes: «¿a qué hora abren?» 🕘",
+  "punch": "Con <b>apiwapp</b> tu WhatsApp responde horarios, precios y pedidos al toque, aunque estés atendiendo.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-10/fotos/foto1.jpg",
+  "credit": "Chidera Faustina Okeke",
+  "fs": 54,
+  "music": {
+   "artist": "Sabrina Carpenter",
+   "title": "Espresso",
+   "why": "Top 5 en Reels esta semana; energía de respuesta rápida, como un WhatsApp que contesta solo (estribillo)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Fiebre de magos 🧙",
+  "kicker": "Se viene la serie y explotó X",
+  "hook": "Si tuvieras <em>una varita</em>, ¿qué le arreglás a tu negocio? ✨",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Spoiler: no hace falta magia. Con <b>automatización con IA</b> esas tareas se hacen solas.",
+  "product": "IA",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-10/fotos/foto2.jpg",
+  "credit": "Wout Vanacker",
+  "fs": 92,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué hechizo le harías a tu negocio?",
+   "options": [
+    "Stock al día 📦",
+    "Cobrar a tiempo 💸",
+    "WhatsApp solo 📲"
+   ]
+  },
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "December Magic",
+   "why": "Instrumental nuevo en el top de Reels; clima de 'magia de diciembre', la temporada alta para los negocios (intro)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Humedad al 93% 💦",
+  "kicker": "Llueve y hacen 30°",
+  "hook": "Hoy hasta <em>las planillas</em> transpiran 🥵",
+  "rows": [
+   {
+    "label": "El Excel con 14 versiones y nadie sabe cuál es la buena",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Un sistema a medida que se actualiza solo",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Chau planillas ✅",
+  "punch": "Hacemos <b>software a medida</b> para que tu negocio no dependa de una planilla eterna.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-10/fotos/foto3.jpg",
+  "credit": "El Swaggy",
+  "fs": 88,
+  "music": {
+   "artist": "Alone in My Room",
+   "title": "Alive Again",
+   "why": "En subida en Reels (+10 puestos); tu negocio 'vuelve a vivir' cuando sale del Excel (drop)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "#cordobatwt 🍻",
+  "bigword": "CÓRDOBA",
+  "kicker": "Córdoba recomienda sus bares en X",
+  "hook": "¿Cuál es <em>tu bar</em> cordobés favorito?",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 360,
+  "punch": "Desde Villa María hacemos <b>apps y tiendas online a medida</b> para que a tu negocio también lo recomienden.",
+  "product": "apps y tiendas online",
+  "cta": "Respondé en la cajita 👆",
+  "photo": "historias-tendencias/2026-12-10/fotos/foto4.jpg",
+  "credit": "Jhana Ellard",
+  "fs": 92,
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Qué bar cordobés recomendás?"
+  },
+  "music": {
+   "artist": "SEVER",
+   "title": "Legacy",
+   "why": "Fijo en el top 25 de Reels; épico y de orgullo: el legado de los negocios que se construyen desde el interior (drop)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "Cuenta regresiva 🎄",
+  "number": "15",
+  "label": "días para<br>Navidad",
+  "nfs": 320,
+  "hook": "Diciembre vende el doble. <em style=\"color:#0B171D\">¿Tus pedidos aguantan?</em>",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> tus preventistas cargan pedidos desde el celular y el depósito los ve al instante.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-10/fotos/foto5.jpg",
+  "credit": "Magic Fan",
+  "fs": 76,
+  "music": {
+   "artist": "AndrisMusic",
+   "title": "Christmas Vibes",
+   "why": "Top 2 de Reels esta semana para preparativos de fiestas; ritmo de temporada alta en el depósito (intro)."
+  }
+ }
+]
