@@ -1,0 +1,115 @@
+[
+ {
+  "layout": "tweet",
+  "trend": "#TheGameAwards 🎮",
+  "kicker": "Anoche se entregaron los premios gamer del año",
+  "time": "08:15 · 11 dic. 2026",
+  "hook": "Anoche premiaron al juego del año 🎮 ¿Tu negocio ya <em>pasó de nivel</em>?",
+  "punch": "Creamos <b>apps a medida</b> para que tus clientes compren, reserven y vuelvan, como a su juego favorito.",
+  "product": "apps a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-11/fotos/foto1.jpg",
+  "credit": "Yasmin Dangor",
+  "fs": 60,
+  "music": {
+   "artist": "GTA San Andreas (Original Soundtrack)",
+   "title": "Grand Theft Auto: San Andreas Theme Song",
+   "why": "Volvió a tendencia en Reels con los videos gamer; es la 'entrada épica' de un negocio que sube de nivel (intro)."
+  }
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#BuenViernes ☕",
+  "kicker": "Viernes en X: todos al grito de #BuenViernes",
+  "hook": "Es viernes: ¿quién <em>contesta el WhatsApp</em> el finde? 📲",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Con <b>apiwapp</b> tu WhatsApp responde, toma pedidos y agenda turnos mientras vos descansás.",
+  "product": "apiwapp",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-11/fotos/foto2.jpg",
+  "credit": "Amr Taha™",
+  "fs": 84,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Quién atiende tu WhatsApp el finde?",
+   "options": [
+    "Yo, siempre 😩",
+    "Nadie 🙈",
+    "Un bot 🤖"
+   ]
+  },
+  "music": {
+   "artist": "Mariah Carey",
+   "title": "All I Want for Christmas Is You",
+   "why": "El audio #1 de Reels esta semana; lo único que querés para Navidad es un finde sin contestar mensajes (estribillo)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Día del Tango 💃",
+  "bigword": "TANGO",
+  "kicker": "11/12 · Día Nacional del Tango",
+  "hook": "El tango se baila <em>de a dos</em>. Tus ventas y tu stock, también 🎶",
+  "punch": "Con <b>distri</b> pedidos, stock y reparto van al mismo compás, sin pisarse los pies.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-11/fotos/foto3.jpg",
+  "credit": "Preillumination SeTh",
+  "fs": 88,
+  "music": {
+   "artist": "Madonna",
+   "title": "Vogue",
+   "why": "En subida en Reels con el 'strike a pose'; la pose final del tango y la postura de un negocio ordenado (estribillo)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "Ajedrez argentino ♟️",
+  "number": "3",
+  "label": "jugadas<br>adelante",
+  "nfs": 400,
+  "hook": "Hoy X está a puro ajedrez ♟️ <em style=\"color:#0B171D\">¿Tu campaña ya tiene jugada?</em>",
+  "punch": "Con <b style=\"color:#0B171D\">agro</b> planificás lotes, insumos y labores antes de mover una ficha en el campo.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-11/fotos/foto4.jpg",
+  "credit": "Edwin Splisser",
+  "fs": 76,
+  "music": {
+   "artist": "Cheema Y & Gur Sidhu",
+   "title": "Luxury",
+   "why": "Top 10 de canciones en Instagram; el lujo de ganar la partida por haberla pensado antes (drop)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "#MasterChefCelebrity",
+  "kicker": "La cocina de la tele, en tendencia",
+  "hook": "Cocinar con el reloj encima. <em>¿Tu consultorio también?</em>",
+  "rows": [
+   {
+    "label": "Turnos en un cuaderno y 5 pacientes llamando a la vez",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Agenda online + recordatorio automático por WhatsApp",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Plato aprobado ✅",
+  "punch": "Con <b>medapp</b> tu consultorio sale a horario: turnos online, historia clínica y recordatorios.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-11/fotos/foto5.jpg",
+  "credit": "Duane Mendes",
+  "fs": 72,
+  "music": {
+   "artist": "Layup",
+   "title": "Who You Share It With",
+   "why": "Top en montajes de agradecimiento de fin de año; un consultorio que cierra el año con tiempo para sus pacientes (estribillo)."
+  }
+ }
+]
