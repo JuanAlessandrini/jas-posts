@@ -1,0 +1,126 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "#EsteFinde 🛒",
+  "kicker": "Sábado en X: #EsteFinde y #BuenSabado",
+  "hook": "Es sábado: ¿tu negocio <em>toma pedidos</em> o duerme? 😴",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Con <b>distri</b> tus clientes cargan pedidos online 24/7 y el lunes arrancás con todo listo.",
+  "product": "distri",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-12/fotos/foto1.jpg",
+  "credit": "Ruchindra Gunasekara",
+  "fs": 84,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Tu negocio toma pedidos el finde?",
+   "options": [
+    "Sí, a mano 📝",
+    "No, hasta el lunes",
+    "Online 24/7 ⚡"
+   ]
+  },
+  "music": {
+   "artist": "Kelly Clarkson",
+   "title": "Underneath the Tree",
+   "why": "El audio de los Reels de 'mostrá tu laburo' de diciembre; energía de negocio que no para ni en el finde (estribillo)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "Mar del Plata 🏖️",
+  "number": "20",
+  "label": "días para<br>enero",
+  "nfs": 360,
+  "hook": "La Costa ya <em style=\"color:#0B171D\">calienta motores</em> 🏖️ ¿Tus alquileres también?",
+  "punch": "Con <b style=\"color:#0B171D\">JAS Inmobiliaria</b> gestionás temporarios, reservas, contratos y cobros en un solo lugar.",
+  "product": "JAS Inmobiliaria",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-12/fotos/foto2.jpg",
+  "credit": "Annie Spratt",
+  "fs": 74,
+  "music": {
+   "artist": "Harry Styles",
+   "title": "Coming Up Roses",
+   "why": "Suena en los recaps de fin de año; 'todo viene saliendo bien' para la temporada que arranca (estribillo)."
+  },
+  "photo_pos": "center 72%"
+ },
+ {
+  "layout": "tweet",
+  "trend": "Bioshock 🎮",
+  "kicker": "Los clásicos gamer vuelven remasterizados",
+  "time": "09:12 · 12 dic. 2026",
+  "hook": "Los juegos de 2007 vuelven <em>remasterizados</em>. ¿Tu sistema de 2007 sigue igual? 👀",
+  "punch": "Hacemos <b>software a medida</b>: modernizamos tu sistema viejo, lo llevamos a la nube y al celular.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-12/fotos/foto3.jpg",
+  "credit": "Eugen",
+  "fs": 58,
+  "music": {
+   "artist": "Thundercat",
+   "title": "Them Changes",
+   "why": "Audio top de transiciones estéticas; el 'antes y después' de un negocio que se anima al cambio (intro + bajo)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Nostalgia 90s 📼",
+  "kicker": "X está a puro revival noventoso",
+  "bigword": "1990",
+  "hook": "Volvieron los 90. <em>¿Tu sistema</em> nunca se fue? 📼",
+  "sticker_slot": true,
+  "sticker_hint": "¿Cuánto te pasa? 👇",
+  "slot_h": 340,
+  "punch": "Hacemos <b>apps y sistemas a medida</b> para que tu negocio deje el casete y pase al celular.",
+  "product": "apps a medida",
+  "cta": "Mové el slider 👆",
+  "photo": "historias-tendencias/2026-12-12/fotos/foto4.jpg",
+  "credit": "Swapnil Sharma",
+  "fs": 100,
+  "sticker": {
+   "type": "slider",
+   "question": "¿Cuán noventoso es tu sistema?",
+   "emoji": "📼"
+  },
+  "music": {
+   "artist": "Wham!",
+   "title": "Last Christmas",
+   "why": "Clásico ochentoso que vuelve a explotar en Reels; perfecto para 'el último fin de año con el sistema viejo' (estribillo)."
+  },
+  "photo_style": "full",
+  "photo_pos": "center 40%"
+ },
+ {
+  "layout": "meme",
+  "trend": "NBA Cup 🏀",
+  "kicker": "Anoche se definió la copa de la NBA",
+  "hook": "Un equipo campeón <em>no se arma de casualidad</em> 🏆",
+  "rows": [
+   {
+    "label": "Contratar al primer CV que llegó por mail",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Buscar y filtrar talentos con jashr",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Fichaje ganador ✅",
+  "punch": "Con <b>jashr</b> publicás búsquedas, filtrás candidatos y armás tu equipo ideal sin perder tiempo.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-12/fotos/foto5.jpg",
+  "credit": "Marius Kriz",
+  "fs": 82,
+  "music": {
+   "artist": "Avril Lavigne",
+   "title": "I'm With You",
+   "why": "Furor en el trend de cámara lenta; el 'estoy con vos' de un equipo bien armado (estribillo)."
+  }
+ }
+]
