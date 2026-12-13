@@ -23,7 +23,7 @@ Campos por layout:
   encuesta: options [{text, pct}] (encuesta simulada), o bien sticker_slot: true (+ sticker_hint, slot_h)
            para dejar un espacio libre (~380 px) donde se pega a mano el sticker REAL de encuesta/pregunta de Instagram
   dato:    number, label
-  split:   art ("eq" ecualizador | "rings" | "bars")
+  split:   art ("eq" ecualizador | "rings" | "bars" | "none" sin ilustración)
 
 Zonas seguras: todo el contenido vive entre y=250 y y=1580 (1920-340).
 Las franjas de arriba/abajo solo llevan fondo y decoración.
@@ -209,6 +209,8 @@ def L_split(s, rnd):
     elif art == "rings":
         svg = '<svg viewBox="0 0 980 320" width="936">' + "".join(
             f'<circle cx="490" cy="160" r="{r}" fill="none" stroke="#7CE395" stroke-width="10" opacity="{1-r/200:.2f}"/>' for r in range(30, 190, 32)) + '</svg>'
+    elif art == "none":  # sin ilustración: la foto queda limpia arriba
+        svg = '<div style="height:320px"></div>'
     else:
         svg = '<svg viewBox="0 0 980 320" width="936">' + "".join(
             f'<rect x="{60+i*120}" y="{300-v}" width="80" height="{v}" rx="12" fill="#55C596"/>' for i, v in enumerate([80, 120, 110, 170, 220, 260, 300])) + '</svg>'

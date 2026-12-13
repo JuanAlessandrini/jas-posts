@@ -1,0 +1,125 @@
+[
+ {
+  "layout": "dato",
+  "trend": "Final del Clausura ⚽",
+  "number": "120'",
+  "label": "sin goles<br>y a penales",
+  "nfs": 300,
+  "hook": "Se definió <em style=\"color:#0B171D\">por penales</em>. ¿Tus ventas también? ⚽",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> ves pedidos, cobranzas y stock en tiempo real: nada queda librado al último tiro.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-13/fotos/foto1.jpg",
+  "credit": "Abdennour Boudjema",
+  "fs": 76,
+  "music": {
+   "artist": "Taylor Swift",
+   "title": "I Knew It, I Knew You",
+   "why": "El audio del challenge 'back-to-back' con compañeros de laburo; el 'lo sabía' del arquero que adivina el penal (estribillo)."
+  },
+  "photo_pos": "center 62%"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#FreestyleWorldCup 🎤",
+  "kicker": "El mundial de freestyle copó X",
+  "hook": "Improvisar rinde en una <em>batalla de rap</em>. En tu WhatsApp, no 🎤",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Con <b>apiwapp</b> respondés al toque, con mensajes automáticos y todo tu equipo en un solo número.",
+  "product": "apiwapp",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-13/fotos/foto2.jpg",
+  "credit": "Anthony Lim",
+  "fs": 80,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cómo respondés tus WhatsApp?",
+   "options": [
+    "A mano, de a uno 🐢",
+    "Con respuestas listas",
+    "Bot 24/7 🤖"
+   ]
+  },
+  "music": {
+   "artist": "altego_music",
+   "title": "Drop It Like It's Hot x Stayin' Alive (Altégo Mix)",
+   "why": "Base hip hop + el audio de los clips de 'un mensaje con confianza'; flow de negocio que responde rápido (drop del mix)."
+  }
+ },
+ {
+  "layout": "titular",
+  "trend": "Otra vez diciembre 🎄",
+  "kicker": "La frase que explotó en X",
+  "bigword": "DIC",
+  "hook": "Otra vez diciembre… <em>¿y el balance?</em> 😵‍💫",
+  "sticker_slot": true,
+  "sticker_hint": "¿Cuánto te agarró? 👇",
+  "slot_h": 340,
+  "punch": "Hacemos <b>software a medida</b> para que cierres el año con números claros, no con 20 planillas.",
+  "product": "software a medida",
+  "cta": "Mové el slider 👆",
+  "photo": "historias-tendencias/2026-12-13/fotos/foto3.jpg",
+  "credit": "Bianca Ackermann",
+  "fs": 104,
+  "photo_style": "full",
+  "sticker": {
+   "type": "slider",
+   "question": "¿Cuánto te agarró diciembre?",
+   "emoji": "😵‍💫"
+  },
+  "music": {
+   "artist": "Sabrina Carpenter",
+   "title": "White Xmas",
+   "why": "El audio de los anuncios de ofertas y cierres de fin de año en Reels; diciembre de negocio con onda (estribillo)."
+  }
+ },
+ {
+  "layout": "split",
+  "trend": "#BuenDomingo 🔥",
+  "kicker": "Domingo en X = asado",
+  "art": "none",
+  "hook": "El asado del domingo <em>empieza en el campo</em> 🥩",
+  "punch": "Con <b>agro</b> llevás lotes, hacienda, labores y costos de tu campo desde el celular.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-13/fotos/foto4.jpg",
+  "credit": "Óscar Salgado",
+  "fs": 84,
+  "music": {
+   "artist": "Layup",
+   "title": "Who You Share It With",
+   "why": "El audio de los montajes de agradecimiento de fin de año; lo que importa es con quién lo compartís, del campo a la mesa (estribillo)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "GOTY 🎮",
+  "kicker": "Ya se eligió el juego del año",
+  "hook": "¿En qué <em>nivel</em> está tu negocio? 🎮",
+  "rows": [
+   {
+    "label": "Nivel 1: pedidos anotados en un cuaderno",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Nivel final: tu propia app en el celu",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Level up ✅",
+  "punch": "Hacemos <b>apps a medida</b> para que tus clientes te encuentren, pidan y paguen desde el celular.",
+  "product": "apps a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-13/fotos/foto5.jpg",
+  "credit": "Yasmin Dangor",
+  "fs": 88,
+  "music": {
+   "artist": "Michael Hunter",
+   "title": "Grand Theft Auto: San Andreas Theme",
+   "why": "Furor en los Reels de 'misión de videojuego'; tu negocio pasando de nivel, justo la semana del juego del año (intro)."
+  }
+ }
+]
