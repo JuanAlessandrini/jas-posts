@@ -1,0 +1,115 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Se cayó WhatsApp 📵",
+  "kicker": "Apagón mundial de WhatsApp, IG y Facebook",
+  "hook": "Se cayó WhatsApp y volvimos al <em>teléfono de línea</em> ☎️",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Con tu <b>tienda online propia</b> los pedidos siguen entrando aunque se caigan las redes.",
+  "product": "e-commerce",
+  "cta": "Votá en la encuesta 👆",
+  "photo": "historias-tendencias/2026-12-14/fotos/foto1.jpg",
+  "credit": "Nguyen Dang Hoang Nhu",
+  "fs": 78,
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué hiciste sin WhatsApp?",
+   "options": [
+    "Llamé por teléfono ☎️",
+    "Mandé un mail 📧",
+    "Fui en persona 🚶"
+   ]
+  },
+  "music": {
+   "artist": "John Williams",
+   "title": "The House (Home Alone)",
+   "why": "El audio de los videos de caos y frustración navideña; 'solo en casa' sin WhatsApp (intro)."
+  }
+ },
+ {
+  "layout": "split",
+  "trend": "Nueva era ✨",
+  "kicker": "Las eras copan X otra vez",
+  "art": "none",
+  "hook": "Tu negocio también merece <em>una nueva era</em> ✨",
+  "punch": "Con <b>automatización con IA</b> dejás atrás las tareas repetidas y arrancás 2027 en otro nivel.",
+  "product": "automatización con IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-14/fotos/foto2.jpg",
+  "credit": "Fabio Traina",
+  "fs": 76,
+  "music": {
+   "artist": "Thundercat",
+   "title": "Them Changes",
+   "why": "Furor en transiciones y behind-the-scenes; el antes y después de un negocio que cambia de era (bajo inicial)."
+  }
+ },
+ {
+  "layout": "tweet",
+  "trend": "Fórmula 1 🏎️",
+  "kicker": "Una escudería top se quedó sin jefe de equipo",
+  "time": "08:47 · 14 dic. 2026",
+  "hook": "Hasta en la Fórmula 1 cuesta encontrar al <em>jefe de equipo</em> ideal 🏎️",
+  "punch": "Con <b>jashr</b> publicás la búsqueda, filtrás candidatos y encontrás a tu piloto… o a tu gerente.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-14/fotos/foto3.jpg",
+  "credit": "Louis Verplancken",
+  "fs": 60,
+  "music": {
+   "artist": "The Weeknd ft. Playboi Carti",
+   "title": "Timeless (Instrumental)",
+   "why": "Instrumental top en Reels; energía de equipo ganador que se arma para durar (drop inicial)."
+  }
+ },
+ {
+  "layout": "meme",
+  "trend": "Mercado de pases ⚽",
+  "kicker": "Los clubes salen a buscar refuerzos",
+  "hook": "Todos buscan <em>refuerzos</em>. ¿Y tu distribuidora? ⚽",
+  "rows": [
+   {
+    "label": "Preventista con talonario y birome",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Preventista con distri en el celular",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Refuerzo de lujo ✅",
+  "punch": "Con <b>distri</b> tus vendedores cargan pedidos en la calle y vos ves stock y cobranzas al instante.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-14/fotos/foto4.jpg",
+  "credit": "Markus Spiske",
+  "fs": 84,
+  "music": {
+   "artist": "NDIOUGA KÉBÉ RECORDS",
+   "title": "Saxophone Getting Louder",
+   "why": "El audio de las entradas épicas que van subiendo; la presentación del refuerzo estrella (crescendo)."
+  }
+ },
+ {
+  "layout": "dato",
+  "trend": "#BuenLunes ☕",
+  "number": "8:01",
+  "label": "y la agenda del<br>consultorio ya explotó",
+  "nfs": 280,
+  "hook": "Lunes en el consultorio: <em>todos quieren turno ya</em> 🩺",
+  "punch": "Con <b>medapp</b> tus pacientes sacan turno online y reciben recordatorio: menos llamadas, menos ausencias.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "photo": "historias-tendencias/2026-12-14/fotos/foto5.jpg",
+  "credit": "Praise Judah",
+  "fs": 74,
+  "music": {
+   "artist": "Mariah Carey",
+   "title": "All I Want for Christmas Is You",
+   "why": "El audio de las wish lists de diciembre; lo único que querés es una agenda que se ordene sola (estribillo)."
+  }
+ }
+]
