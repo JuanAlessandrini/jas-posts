@@ -1,0 +1,113 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Trofeo de Campeones 🏆",
+  "kicker": "Este sábado, en el Kempes",
+  "hook": "Hay final en Córdoba: <em>¿qué no falta en la previa?</em> ⚽",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "fs": 80,
+  "punch": "Lo que elijas, que haya stock. Con <b>distri</b> los pedidos entran al instante y el depósito no se queda corto.",
+  "product": "distri",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué no falta en la previa?",
+   "options": [
+    "Asado 🔥",
+    "Picada 🧀",
+    "Bebida fría 🥤",
+    "Hielo 🧊"
+   ]
+  },
+  "music": {
+   "artist": "DJ PAUL BIGATA OFFICIAL 2.0",
+   "title": "JINGLE BELL ROCK BRAZIL DJ PAUL BIGATA V.2",
+   "why": "Navideño en clave funk: clima de previa y de diciembre a full para vender (el drop)."
+  },
+  "photo": "historias-tendencias/2026-12-15/fotos/foto1.jpg",
+  "credit": "Kajetan Sumila"
+ },
+ {
+  "layout": "dato",
+  "trend": "#BuenMartes ☀️",
+  "number": "29°",
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px'>y sol pleno<br>en Villa María</span>",
+  "nfs": 330,
+  "fs": 84,
+  "hook": "Día de cosecha: <em style=\"color:#0B171D\">que no se te vuele ningún dato</em>",
+  "punch": "Con <b style=\"color:#0B171D\">agro</b> registrás rindes, labores y costos de cada lote desde el celular, sin salir del campo.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Harry Styles",
+   "title": "Coming Up Roses",
+   "why": "Se usa para repasar los logros del año: lo que sembraste, ahora lo cosechás (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-15/fotos/foto2.jpg",
+  "credit": "Alexandr Bormotin"
+ },
+ {
+  "layout": "tweet",
+  "trend": "Noche de metal 🤘",
+  "kicker": "Anoche tembló el Movistar Arena",
+  "time": "08:55 · 15 dic. 2026",
+  "fs": 60,
+  "hook": "Anoche el pogo fue en el Movistar Arena 🤘 Hoy el pogo está en tu WhatsApp",
+  "punch": "Con <b>apiwapp</b> cada consulta tiene su respuesta: mensajes automáticos y todo tu equipo en un solo número.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Carl Douglas",
+   "title": "Kung Fu Fighting",
+   "why": "Furor en reels de equipos de trabajo: así se pelea con 200 mensajes sin leer (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-15/fotos/foto3.jpg",
+  "credit": "Teagan Methorst"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Tráiler épico 🎬",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Volvió la fantasía épica</span>",
+  "fs": 88,
+  "hook": "Toda gran aventura arranca con <em>el equipo correcto</em> 🏔️",
+  "punch": "Con <b>jashr</b> publicás la búsqueda, filtrás candidatos y encontrás a quien te acompañe hasta la cima.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Pink Floyd",
+   "title": "Time",
+   "why": "En tendencia en reels de antes y después; clima épico y un mensaje de negocios: no pierdas tiempo para armar tu equipo (solo de guitarra)."
+  },
+  "photo": "historias-tendencias/2026-12-15/fotos/foto4.jpg",
+  "credit": "JUSTIN BUISSON"
+ },
+ {
+  "layout": "titular",
+  "photo_style": "full",
+  "trend": "#EsMiSueño 🎤",
+  "kicker": "Se viene la gran final",
+  "fs": 96,
+  "hook": "¿Cuál es <em>el sueño</em><br>de tu negocio<br>para 2027? ✨",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 380,
+  "punch": "Una app, una tienda online, un sistema propio: en JAS lo hacemos <b>a medida</b>.",
+  "product": "software a medida",
+  "cta": "Respondé en la cajita 👆",
+  "sticker": {
+   "type": "pregunta",
+   "question": "Mi negocio sueña con…",
+   "options": []
+  },
+  "music": {
+   "artist": "Justin Timberlake",
+   "title": "Summer Love",
+   "why": "Se usa para festejar a quienes estrenan casa propia: la energía de un sueño cumplido (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-15/fotos/foto5.jpg",
+  "credit": "Matthew Jungling"
+ }
+]
