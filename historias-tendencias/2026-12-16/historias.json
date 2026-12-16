@@ -1,0 +1,109 @@
+[
+ {
+  "layout": "dato",
+  "trend": "Nuevo transporte 🚍",
+  "photo_pos": "center 22%",
+  "number": "<span style='color:#7CE395;text-shadow:0 6px 30px rgba(0,0,0,.6)'>4’</span>",
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px'>la promesa<br>en hora pico</span>",
+  "nfs": 330,
+  "fs": 84,
+  "hook": "Prometen uno cada 4 minutos. <em style=\"color:#0B171D\">¿Y tu respuesta de WhatsApp?</em>",
+  "punch": "Con <b style=\"color:#0B171D\">apiwapp</b> nadie queda esperando en la parada: tu negocio responde al toque, solo.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chris Rea",
+   "title": "Driving Home for Christmas",
+   "why": "En tendencia esta semana en Reels de viajes; es la vuelta del laburo sin mensajes pendientes (intro de piano y primer verso)."
+  },
+  "photo": "historias-tendencias/2026-12-16/fotos/foto1.jpg",
+  "credit": "Allen Boguslavsky"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "photo_pos": "center 12%",
+  "trend": "El estreno del año 🍿",
+  "kicker": "Las entradas vuelan",
+  "fs": 92,
+  "hook": "Todos corren por <em>su entrada</em>. ¿Tu web aguanta? 🍿",
+  "punch": "Hacemos tu <b>tienda online</b> para que el día de más ventas sea una fiesta y no una película de terror.",
+  "product": "e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chuck Berry",
+   "title": "Run Rudolph Run",
+   "why": "Top 3 de audios en Reels esta semana, en videos de carreras; es la corrida por comprar antes de que se agote (riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-16/fotos/foto2.jpg",
+  "credit": "Alice Voigt"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#Atrapados 🔒",
+  "kicker": "Reality de oficina",
+  "fs": 88,
+  "hook": "¿Qué te tiene <em>atrapado</em> en tu negocio? 🔒",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "La salida existe: en <b>JAS</b> automatizamos con IA lo que hoy te encierra.",
+  "product": "automatización con IA",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué te tiene atrapado?",
+   "options": [
+    "El Excel 📊",
+    "Los papeles 📄",
+    "El WhatsApp 📱",
+    "Todo junto 😵"
+   ]
+  },
+  "music": {
+   "artist": "Gwen Stefani",
+   "title": "What You Waiting For?",
+   "why": "Viene sonando en Reels motivacionales; el empujón para dejar de dar vueltas y cambiar la forma de trabajar (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-16/fotos/foto3.jpg",
+  "credit": "Giuseppe Famiani"
+ },
+ {
+  "layout": "titular",
+  "photo_style": "top",
+  "photo_pos": "center 78%",
+  "bigword": "PILETA",
+  "trend": "#BuenMiércoles ☀️",
+  "kicker": "Hoy en Villa María",
+  "fs": 100,
+  "hook": "Con 30°, todos buscan <em>casa con pileta</em> 🏊",
+  "punch": "Con <b>JAS Inmobiliaria</b> tenés propiedades, consultas y contratos en un solo lugar.",
+  "product": "inmobiliaria",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Lou Bega",
+   "title": "Mambo No. 5",
+   "why": "En tendencia esta semana por un reto de baile; verano, buena onda y consultas que se suman de a una (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-16/fotos/foto4.jpg",
+  "credit": "John Fornander"
+ },
+ {
+  "layout": "tweet",
+  "trend": "Radio a la mañana 📻",
+  "kicker": "Arranca el día en el campo",
+  "time": "08:40 · 16 dic. 2026",
+  "fs": 60,
+  "hook": "Mate ✅ Radio ✅ Cuaderno de los lotes… ¿dónde quedó el cuaderno? 📻🌾",
+  "punch": "Con <b>agro</b> tenés labores, rindes y costos de cada lote en el celular. La radio, dejala prendida.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Nino Bravo",
+   "title": "Un Beso y Una Flor",
+   "why": "Top 10 de Instagram en diciembre según Metricool; clásico de radio sobre salir a buscar un futuro mejor (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-16/fotos/foto5.jpg",
+  "credit": "Irina Kurash"
+ }
+]
