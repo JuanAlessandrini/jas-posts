@@ -16,6 +16,7 @@ historias.json: lista de objetos. Campos comunes:
   photo_style (opcional) cómo se integra la foto: "full" (fondo completo con velo),
            "hero" (foto protagonista, texto abajo), "top" (foto arriba que se funde),
            "split" (foto arriba con corte diagonal). Default según layout.
+  veil     (opcional) 0 a 1: intensidad del velo oscuro sobre la foto (default 1; menos = foto más clara)
 Campos por layout:
   titular: bigword (palabra gigante de fondo); también acepta sticker_slot (+ sticker_hint, slot_h)
   tweet:   time (ej. "11:42 · 22 nov. 2026")
@@ -247,8 +248,9 @@ def page(s, i):
             deco = ""  # la foto es el fondo: sin decoración encima
         photo = f'<div class="photo" style="background-image:url(\'{data_uri(s["photo"])}\');background-position:{s.get("photo_pos","center")}"></div>'
         credit = f'<small>Foto: {html.escape(s.get("credit",""))} / Unsplash</small>'
+    veil = f'.photo:after{{opacity:{float(s["veil"])}}}' if s.get("veil") is not None else ""
     css = CSS.replace("__ST__", str(SAFE_TOP)).replace("__SB__", str(SAFE_BOTTOM))
-    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body class="{cls}">
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{css}{veil}</style></head><body class="{cls}">
 {photo}{deco}
 <div class="safe">
  <header><img src="{LOGO}"><div class="chip"><i>Tendencia ·</i>{s.get('trend','')}</div></header>

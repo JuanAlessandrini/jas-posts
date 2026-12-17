@@ -1,0 +1,129 @@
+[
+ {
+  "layout": "meme",
+  "trend": "Multiverso 🌀",
+  "kicker": "El estreno del que todos hablan",
+  "fs": 88,
+  "hook": "En algún universo, <em>tu stock cierra perfecto</em>",
+  "rows": [
+   {
+    "label": "Universo planilla:<br>«creo que quedaban 12»",
+    "value": "😵‍💫",
+    "hot": true
+   },
+   {
+    "label": "Universo distri:<br>stock al día",
+    "value": "😎"
+   }
+  ],
+  "stamp": "¡Cruzá el portal!",
+  "punch": "Con <b>distri</b>, pedidos, stock y reparto viven todos en el mismo universo.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Andy Williams",
+   "title": "It's the Most Wonderful Time of the Year",
+   "why": "N.º 2 entre los audios de Reels de esta semana; guiño irónico al momento del año con más pedidos para una distribuidora (estribillo inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-17/fotos/foto1.jpg",
+  "credit": "Phillip Flores",
+  "photo_pos": "center 43%"
+ },
+ {
+  "layout": "titular",
+  "photo_style": "full",
+  "trend": "17 de diciembre 🧮",
+  "kicker": "Día del Contador Público",
+  "fs": 100,
+  "hook": "Feliz día a quien <em>descifra tus tickets</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Confesá acá 👇",
+  "slot_h": 380,
+  "punch": "Regalale orden: <b>software a medida</b> con ventas, gastos y facturas en un solo lugar.",
+  "product": "software a medida",
+  "cta": "Deslizá y confesá 👆",
+  "sticker": {
+   "type": "slider",
+   "question": "¿Cuánto sufre tu contador con vos?",
+   "emoji": "😅"
+  },
+  "music": {
+   "artist": "Audio original de @ricothebullyrescue",
+   "title": "Where Did All Your Money Go",
+   "why": "Pitidos de posnet convertidos en villancico, viral esta semana; es plata que sale y tickets que se juntan (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-17/fotos/foto2.jpg",
+  "credit": "Alexander Grey",
+  "veil": 0.8
+ },
+ {
+  "layout": "dato",
+  "trend": "Zaps en WhatsApp ⚡",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>24 h</span>",
+  "nfs": 270,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px'>y la foto<br>desaparece</span>",
+  "fs": 84,
+  "hook": "Que se borre la foto, <em style=\"color:#0B171D\">no la consulta de tu cliente</em>",
+  "punch": "Con <b style=\"color:#0B171D\">apiwapp</b> respondés al toque y todo tu equipo atiende desde un solo número.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Fedde Le Grand & Ida Corr",
+   "title": "Let Me Think About It (Club Mix)",
+   "why": "En tendencia en Reels desde el 11/12; es el clásico «dejame que lo piense» del cliente que después vuelve a escribir (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-17/fotos/foto3.jpg",
+  "credit": "David Monje",
+  "photo_pos": "center 60%"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Mundial 2030 ⚽",
+  "kicker": "Clasificados, y recién es 2026",
+  "fs": 92,
+  "hook": "Ya estamos en el Mundial 2030. <em>¿Y los turnos de enero?</em>",
+  "punch": "Con <b>medapp</b> tus pacientes sacan turno online y reciben recordatorio. Vos, tranquilo.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "JVKE & Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "Top de Reels en diciembre, usado para contar historias de negocios y crecimiento; energía de ir un paso adelante (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-17/fotos/foto4.jpg",
+  "credit": "Yingjie Wang",
+  "photo_pos": "center 30%"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#BuenJueves 🎁",
+  "kicker": "En 7 días es Nochebuena",
+  "fs": 88,
+  "hook": "Falta una semana: <em>¿cómo venís con los regalos?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 400,
+  "punch": "Siempre hay quien compra a último momento: con tu <b>tienda online</b> le vendés a cualquier hora.",
+  "product": "e-commerce",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cómo venís con los regalos?",
+   "options": [
+    "Todo listo 😎",
+    "Por la mitad 🛍️",
+    "El 24 a las 19 h 🏃",
+    "¿Qué regalos? 🙈"
+   ]
+  },
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "Hot Cocoa Swing",
+   "why": "El audio más usado en Reels esta semana; swing navideño instrumental que se usa para mostrar productos de temporada (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-17/fotos/foto5.jpg",
+  "credit": "Julia Blumberg",
+  "veil": 0.78
+ }
+]
