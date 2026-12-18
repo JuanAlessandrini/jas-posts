@@ -1,0 +1,120 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "#FelizMundialidad ⭐",
+  "kicker": "18/12: 4 años de la tercera",
+  "fs": 86,
+  "hook": "4 años y <em>todavía nos tiemblan las piernas</em> ⭐⭐⭐",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Aquel equipo jugaba de memoria. Con <b>distri</b> tus vendedores también: pedidos, clientes y rutas en el celu.",
+  "product": "distri",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Dónde viste la final del 18/12?",
+   "options": [
+    "En casa 🛋️",
+    "En un bar 🍻",
+    "En el laburo 🙈",
+    "No pude mirar 😰"
+   ]
+  },
+  "music": {
+   "artist": "Pink Floyd",
+   "title": "Time",
+   "why": "En tendencia en Reels para el formato «antes y ahora»: 4 años después, del festejo al equipo que vende como campeón (desde el arranque instrumental)."
+  },
+  "photo": "historias-tendencias/2026-12-18/fotos/foto1.jpg",
+  "credit": "Markus Spiske",
+  "photo_pos": "center 60%"
+ },
+ {
+  "layout": "dato",
+  "trend": "Aguinaldo 💸",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>HOY</span>",
+  "nfs": 270,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px'>vence la 2ª cuota<br>del aguinaldo</span>",
+  "fs": 82,
+  "hook": "Cae el aguinaldo. <em style=\"color:#0B171D\">¿Te encuentra abierto?</em> 🛍️",
+  "punch": "Con tu <b style=\"color:#0B171D\">tienda online</b> la plata de diciembre te compra a las 3 de la mañana, en pijama y sin hacer fila.",
+  "product": "e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Gwen Stefani",
+   "title": "Santa Baby",
+   "why": "En tendencia esta semana para unboxings y listas de deseos; es el tema de «gastate el aguinaldo» con onda (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-18/fotos/foto2.jpg",
+  "credit": "Aninge Fetzer",
+  "photo_pos": "center 45%"
+ },
+ {
+  "layout": "tweet",
+  "trend": "Tormentas 🌩️",
+  "kicker": "Alerta naranja en el norte de Córdoba",
+  "time": "08:50 · 18 dic. 2026",
+  "fs": 60,
+  "hook": "Productor cordobés hoy: mirando el cielo 🌩️, el pluviómetro y el grupo de WhatsApp. Todo al mismo tiempo.",
+  "punch": "Con <b>agro</b> anotás los milímetros de cada lote, las labores y los costos desde el celu. El cielo miralo igual.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Avril Lavigne",
+   "title": "I'm With You",
+   "why": "Trend de Reels de «calma en medio del caos»: afuera llueve, adentro tenés todo anotado (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-18/fotos/foto3.jpg",
+  "credit": "Dave Hoefler"
+ },
+ {
+  "layout": "meme",
+  "trend": "Noche de guantes 🥊",
+  "kicker": "Hoy se suben al ring los del streaming",
+  "fs": 80,
+  "hook": "Hoy hay pelea. <em>¿Y vos con qué peleás?</em>",
+  "rows": [
+   {
+    "label": "Vos vs. la planilla<br>y 300 WhatsApp sin leer",
+    "value": "🥊",
+    "hot": true
+   },
+   {
+    "label": "KO:<br>lo automatizás con IA",
+    "value": "🏆"
+   }
+  ],
+  "stamp": "¡Ganás por KO!",
+  "punch": "Con <b>automatización con IA</b> las tareas repetidas se hacen solas y vos dejás de pelear con el día a día.",
+  "product": "automatización con IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Carl Douglas",
+   "title": "Kung Fu Fighting",
+   "why": "Audio en tendencia esta semana para videos de «pelea» graciosos; energía de ring para noquear tareas (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-18/fotos/foto4.jpg",
+  "credit": "charlesdeluvio",
+  "photo_pos": "center 35%"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "#BuenViernes 🥂",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Último viernes antes de las fiestas</span>",
+  "fs": 88,
+  "hook": "Hoy se brinda <em>por el equipo</em> 🥂 ¿Y en enero quién se suma?",
+  "punch": "Con <b>jashr</b> publicás la búsqueda, filtrás CVs y arrancás el año con la gente que tu negocio necesita.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Kelly Clarkson",
+   "title": "Underneath the Tree",
+   "why": "Trend de Reels «dejen de pedirle a Papá Noel», usado para presumir de laburo y de equipo (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-18/fotos/foto5.jpg",
+  "credit": "Kateryna Hliznitsova",
+  "photo_pos": "center 40%"
+ }
+]
