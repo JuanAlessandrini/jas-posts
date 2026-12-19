@@ -1,0 +1,120 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Trofeo de Campeones 🏆",
+  "kicker": "Hoy 20 h · Final en el Kempes 🏆",
+  "fs": 90,
+  "hook": "La última final del año <em>se juega en Córdoba</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Y el software que hace jugar de memoria a tu equipo también: <b>hecho en Villa María</b>, a tu medida.",
+  "product": "software a medida",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Quién levanta la copa hoy?",
+   "options": [
+    "River ⚪🔴",
+    "Belgrano 🩵",
+    "Yo, laburando 💻"
+   ]
+  },
+  "music": {
+   "artist": "JVKE y Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "Top de Reels este mes para montajes de «historia de origen de un negocio»: orgullo de lo hecho en Córdoba (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-19/fotos/foto1.jpg",
+  "credit": "Kajetan Sumila",
+  "photo_pos": "center 50%"
+ },
+ {
+  "layout": "titular",
+  "trend": "#Doomsday 🎬",
+  "kicker": "El estreno del finde divide a la crítica",
+  "bigword": "THE END",
+  "fs": 104,
+  "hook": "Llegó el fin del mundo. <em>Que sea el de tu Excel.</em>",
+  "punch": "Cambiá la planilla que se cuelga por un <b>sistema a medida</b> que no te deja a mitad de la película.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Sienna Spiro",
+   "title": "The End Of The World",
+   "why": "En el top de audios de Reels esta semana para revelaciones dramáticas: el «fin» de la planilla, con épica (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-19/fotos/foto2.jpg",
+  "credit": "iuliu illes",
+  "photo_pos": "center 30%"
+ },
+ {
+  "layout": "meme",
+  "trend": "#MasterChef 👨‍🍳",
+  "kicker": "El reality que se cocina en X",
+  "fs": 84,
+  "hook": "Tu plato: de jurado. <em>¿Y los pedidos?</em>",
+  "rows": [
+   {
+    "label": "Pedidos por WhatsApp<br>anotados en un papelito",
+    "value": "🔥",
+    "hot": true
+   },
+   {
+    "label": "Con apiwapp:<br>pedidos que se ordenan solos",
+    "value": "⭐"
+   }
+  ],
+  "stamp": "¡Directo al balcón!",
+  "punch": "Con <b>apiwapp</b> el WhatsApp de tu local toma pedidos, responde y no se le quema nada.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "December Magic",
+   "why": "N.º 1 de audios de Reels esta semana para el formato «manos haciendo paso a paso hasta el resultado»: cocina y orden (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-19/fotos/foto3.jpg",
+  "credit": "Jason Leung",
+  "photo_pos": "center 40%"
+ },
+ {
+  "layout": "dato",
+  "trend": "Cuenta regresiva 🎄",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>6</span>",
+  "nfs": 360,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px'>días para<br>Navidad</span>",
+  "fs": 92,
+  "hook": "¿Tu stock <em style=\"color:#0B171D\">llega al 24?</em>",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> sabés qué hay, qué falta y qué reponer antes de que el cliente te lo pida.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Brenda Lee",
+   "title": "Rockin' Around the Christmas Tree",
+   "why": "En tendencia esta semana para mostrar productos de temporada: la góndola llena para las fiestas (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-19/fotos/foto4.jpg",
+  "credit": "Stanislav Rozhkov",
+  "photo_pos": "center 60%"
+ },
+ {
+  "layout": "tweet",
+  "trend": "#SuperSaturday 🛍️",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Último sábado antes de Navidad</span>",
+  "time": "10:30 · 19 dic. 2026",
+  "fs": 58,
+  "hook": "Hoy medio país sale a buscar regalos a último momento 🛍️ y la otra mitad los compra desde el sillón.",
+  "punch": "¿Tu negocio vende en las dos? Con una <b>tienda online</b> vendés aunque la persiana esté baja.",
+  "product": "e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Sabrina Carpenter",
+   "title": "white xmas",
+   "why": "En tendencia en Reels esta semana para anunciar ventas navideñas: compras de último momento (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-19/fotos/foto5.jpg",
+  "credit": "Jim Luo",
+  "photo_pos": "center 40%"
+ }
+]
