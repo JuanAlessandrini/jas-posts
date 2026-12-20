@@ -1,0 +1,122 @@
+[
+ {
+  "layout": "tweet",
+  "trend": "#ParenseDeManosIV 🥊",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Un nocaut en 25 segundos</span>",
+  "time": "09:10 · 20 dic. 2026",
+  "fs": 56,
+  "hook": "Esta semana hubo un nocaut en 25 segundos 🥊 y tu cliente sigue esperando el presupuesto desde el jueves.",
+  "punch": "Con <b>automatización con IA</b> el presupuesto sale solo, en segundos. Ganale a la demora por nocaut.",
+  "product": "Automatización IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Mustafa Saboori",
+   "title": "Aura Farming",
+   "why": "En el top de Reels de la semana para mostrar procesos y software paso a paso: pura energía de «lo resolví en segundos» (desde el drop)."
+  },
+  "photo": "historias-tendencias/2026-12-20/fotos/foto1.jpg",
+  "credit": "Bogdan Yukhymchuk",
+  "photo_pos": "center 70%",
+  "veil": 0.75
+ },
+ {
+  "layout": "dato",
+  "trend": "Llega el verano ☀️",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>17:50</span>",
+  "nfs": 230,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px;font-size:40px'>mañana<br>arranca el<br>verano</span>",
+  "fs": 88,
+  "hook": "El día más largo del año <em style=\"color:#0B171D\">se vive en el campo</em>",
+  "punch": "Con <b style=\"color:#0B171D\">agro</b> registrás cada labor, lote y litro de gasoil desde el celu, aunque haya 15 horas de sol.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Justin Timberlake",
+   "title": "Summer Love",
+   "why": "Vuelve a estar en tendencia en Reels para intros de marca personal; ideal para recibir el verano con el campo trabajando (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-20/fotos/foto2.jpg",
+  "credit": "Kristīne Kozaka",
+  "photo_pos": "center 55%"
+ },
+ {
+  "layout": "meme",
+  "trend": "Domingo a 35° 🥵",
+  "kicker": "Calor de verano antes del verano",
+  "fs": 86,
+  "hook": "Hace 35°. <em>¿Qué se derrite primero?</em>",
+  "rows": [
+   {
+    "label": "Tu stock anotado<br>en una planilla",
+    "value": "🫠",
+    "hot": true
+   },
+   {
+    "label": "Con distri:<br>stock al día, sin sorpresas",
+    "value": "🧊"
+   }
+  ],
+  "stamp": "Fresquito 🧊",
+  "punch": "<b>distri</b> te dice qué hay, qué falta y qué reponer antes de que se te derrita la venta.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Audio original",
+   "title": "bips de pago con tarjeta (festivo)",
+   "why": "Audio en tendencia esta semana para mostrar productos: cada «bip» es una venta que sale con stock real (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-20/fotos/foto3.jpg",
+  "credit": "Vika Wendish",
+  "photo_pos": "center 35%",
+  "veil": 0.7
+ },
+ {
+  "layout": "split",
+  "art": "bars",
+  "trend": "Premier League ⚽",
+  "kicker": "Sábado de fútbol europeo",
+  "fs": 96,
+  "hook": "En la cancha, todo se mide. <em>¿Y en tu empresa?</em>",
+  "punch": "Armamos tu <b>tablero a medida</b>: ventas, cobranzas y equipo en tiempo real, como un partido en vivo.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Lou Bega",
+   "title": "Mambo No. 5 (A Little Bit Of...)",
+   "why": "Viral en Reels esta semana: «un poquito de cada cosa», como un tablero con un poco de cada dato del negocio (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-20/fotos/foto4.jpg",
+  "credit": "Izuddin Helmi Adnan",
+  "photo_pos": "center 45%"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#EsteFinde ☕",
+  "kicker": "Último domingo antes de Navidad",
+  "fs": 92,
+  "hook": "¿El domingo <em>contestás WhatsApp del laburo?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Con <b>apiwapp</b> tu WhatsApp responde, toma pedidos y agenda solo. Vos, al cafecito ☕",
+  "product": "apiwapp",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Contestás WhatsApp del laburo hoy?",
+   "options": [
+    "Sí, siempre 😩",
+    "Ni loco 🏖️",
+    "Que lo haga un bot 🤖"
+   ]
+  },
+  "music": {
+   "artist": "Kelly Clarkson",
+   "title": "Underneath the Tree",
+   "why": "En el top de Reels esta semana con el formato humorístico sobre el propio trabajo: domingo de fiestas sin atender el celu (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-20/fotos/foto5.jpg",
+  "credit": "Sonja Jan",
+  "photo_pos": "center 50%"
+ }
+]
