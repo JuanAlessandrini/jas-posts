@@ -1,0 +1,120 @@
+[
+ {
+  "layout": "meme",
+  "trend": "Partido despedida ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Anoche hubo fiesta en la cancha</span>",
+  "fs": 88,
+  "hook": "Las leyendas también <em>cuelgan los botines</em>",
+  "rows": [
+   {
+    "label": "El Excel y el cuaderno<br>de toda la vida",
+    "value": "🥹👋",
+    "hot": true
+   },
+   {
+    "label": "Tu sistema nuevo,<br>titular desde enero",
+    "value": "🏆"
+   }
+  ],
+  "stamp": "¡Gracias por todo!",
+  "punch": "Dale a tu sistema viejo su partido despedida. El reemplazo te lo hacemos <b>a&nbsp;medida</b>.",
+  "product": "software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Strawberry Guy",
+   "title": "Mrs Magic (Strings Version)",
+   "why": "Es el audio de la tendencia «lo que dejo atrás en 2026»: despedida emotiva para el sistema viejo (entrada de cuerdas)."
+  },
+  "photo": "historias-tendencias/2026-12-21/fotos/foto1.jpg",
+  "credit": "Olumide Adekunle",
+  "photo_pos": "center 78%",
+  "veil": 0.65
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Madryn a Primera ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Salto patagónico 🐋</span>",
+  "fs": 98,
+  "hook": "Subió a Primera.<br><em>¿Y tu negocio, cuándo asciende?</em>",
+  "punch": "Con tu <b>app o e-commerce a medida</b> jugás contra los grandes desde cualquier rincón del país.",
+  "product": "apps y e-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "earfzilla",
+   "title": "vintage vuitton",
+   "why": "Tendencia en Reels para repasar los logros del año: va justo con un ascenso (desde el inicio, con el cambio de ritmo)."
+  },
+  "photo": "historias-tendencias/2026-12-21/fotos/foto2.jpg",
+  "credit": "Zac Bowling",
+  "photo_pos": "center 18%"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#BuenLunes 🎄",
+  "kicker": "Lunes de semana navideña",
+  "fs": 92,
+  "hook": "¿Cómo arrancás esta <em>semana corta?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Lo repetitivo, dejáselo a la <b>automatización con IA</b>. Vos, al brindis sin pendientes&nbsp;🥂",
+  "product": "Automatización IA",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cómo arrancás la semana?",
+   "options": [
+    "A full 🚀",
+    "En modo turrón 🎄",
+    "Sobreviviendo 😅"
+   ]
+  },
+  "music": {
+   "artist": "Andy Williams",
+   "title": "It's the Most Wonderful Time of the Year",
+   "why": "Top de Reels esta semana; suena irónico y simpático contra un lunes lleno de pendientes (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-21/fotos/foto3.jpg",
+  "credit": "Dzmitry Tselabionak",
+  "veil": 0.8
+ },
+ {
+  "layout": "dato",
+  "trend": "Mesa navideña 🎁",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>64%</span>",
+  "nfs": 270,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px;font-size:34px'>compra para la<br>mesa sobre<br>la fecha<span style='display:block;font-size:19px;font-weight:600;color:#cfe3dd;margin-top:8px'>Fuente: Focus Market</span></span>",
+  "fs": 88,
+  "hook": "Se viene el malón <em style=\"color:#0B171D\">por el pan dulce</em>",
+  "punch": "Con <b style=\"color:#0B171D\">distri</b> sabés qué hay en el depósito, qué falta y qué sale en el próximo reparto.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chuck Berry",
+   "title": "Run Rudolph Run",
+   "why": "N.º 3 en Reels esta semana: puro apuro de reparto navideño, a las corridas (riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-21/fotos/foto4.jpg",
+  "credit": "Lee Milo"
+ },
+ {
+  "layout": "titular",
+  "trend": "Maniobra del año 🏁",
+  "kicker": "La eligió la Fórmula 1",
+  "fs": 112,
+  "hook": "La maniobra<br>del año: <em>esquivar<br>a tiempo</em>",
+  "punch": "Con <b>medapp</b> tu consultorio esquiva turnos superpuestos y ausencias: agenda online y recordatorios.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Justice",
+   "title": "Flower In A Hurricane",
+   "why": "En tendencia en Reels: mantener la calma en medio del huracán, como un consultorio con la agenda ordenada."
+  },
+  "photo": "historias-tendencias/2026-12-21/fotos/foto5.jpg",
+  "credit": "Felix Berger",
+  "photo_style": "top",
+  "photo_pos": "center 100%"
+ }
+]
