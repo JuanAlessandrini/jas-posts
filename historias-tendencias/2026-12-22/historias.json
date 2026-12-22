@@ -1,0 +1,123 @@
+[
+ {
+  "layout": "titular",
+  "trend": "#AdiosApache ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Anoche: 7 a 5 y cracks de todo el mundo</span>",
+  "bigword": "ADIÓS",
+  "fs": 112,
+  "hook": "Cracks de mil ligas,<br><em>un solo equipo</em>",
+  "punch": "¿Tus ventas, tu stock y tu WhatsApp juegan juntos? Los <b>integramos a&nbsp;medida</b> en un solo equipo.",
+  "product": "integraciones a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Mustafa Saboori",
+   "title": "Aura Farming",
+   "why": "Audio en tendencia en Reels: puro «aura» de leyendas en la cancha, ideal para un equipo de estrellas (desde el drop)."
+  },
+  "photo": "historias-tendencias/2026-12-22/fotos/foto1.jpg",
+  "credit": "Alex Simpson",
+  "photo_pos": "center",
+  "veil": 0.7
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Olimpia de Oro 🏆",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Anoche se entregaron los premios</span>",
+  "fs": 86,
+  "hook": "¿Quién se lleva el <em>Olimpia de Oro</em> en tu equipo?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Con <b>distri</b> el premio al mejor vendedor se define con datos, no a ojo&nbsp;📊",
+  "product": "distri",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Quién gana el Olimpia en tu equipo?",
+   "options": [
+    "El que más vende 💰",
+    "El que nunca falta ⏰",
+    "El del mate 🧉"
+   ]
+  },
+  "music": {
+   "artist": "JVKE y Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "El audio más usado del mes para montajes de logros y crecimiento de negocios: va con premiar al mejor (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-22/fotos/foto2.jpg",
+  "credit": "Xavier Praillet",
+  "photo_pos": "center",
+  "veil": 0.8
+ },
+ {
+  "layout": "tweet",
+  "trend": "#Mesaza 🍽️",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Se despidió la mesa más famosa de la tele</span>",
+  "time": "08:40 · 22 dic. 2026",
+  "fs": 58,
+  "hook": "Armar una mesaza lleva décadas 🍽️ Armar tu equipo ideal no debería llevarte ni una semana.",
+  "punch": "Con <b>jashr</b> publicás la búsqueda, filtrás candidatos y elegís a quién sentar en tu mesa.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Kelly Clarkson",
+   "title": "Underneath the Tree",
+   "why": "Top de Reels navideños: lo que querés bajo el arbolito es el equipo ideal sentado a tu mesa (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-22/fotos/foto3.jpg",
+  "credit": "Stephanie McCabe",
+  "photo_pos": "center 50%",
+  "veil": 0.7
+ },
+ {
+  "layout": "meme",
+  "trend": "Nueva IA 🤖",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Salió otra IA y X explotó</span>",
+  "fs": 84,
+  "hook": "Salió otra IA. <em>¿Y vos seguís copiando y pegando?</em>",
+  "rows": [
+   {
+    "label": "Pedidos del WhatsApp<br>pasados a mano al Excel",
+    "value": "🥲",
+    "hot": true
+   },
+   {
+    "label": "Con IA + apiwapp:<br>se cargan solos",
+    "value": "⚡"
+   }
+  ],
+  "stamp": "Modo turbo ⚡",
+  "punch": "Te armamos <b>automatización con IA</b> a medida para que la tecnología nueva labure en tu negocio.",
+  "product": "Automatización IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "December Magic",
+   "why": "N.º 1 en Reels para demos de producto: la «magia» de ver una tarea que se hace sola (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-22/fotos/foto4.jpg",
+  "credit": "Jakub Żerdzicki",
+  "photo_pos": "center 30%"
+ },
+ {
+  "layout": "dato",
+  "trend": "#BuenMartes 🎄",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>48</span>",
+  "nfs": 300,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px;font-size:38px'>horas para<br>Nochebuena 🎄</span>",
+  "fs": 92,
+  "hook": "Vos brindás, <em style=\"color:#0B171D\">la agenda trabaja</em>",
+  "punch": "Con <b style=\"color:#0B171D\">medapp</b> tus pacientes sacan y confirman turnos online aunque cierres por las fiestas.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Brenda Lee",
+   "title": "Rockin' Around the Christmas Tree",
+   "why": "Clásico en el top de Reels esta semana: cuenta regresiva y brindis con buena energía (intro y estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-22/fotos/foto5.jpg",
+  "credit": "Kateryna Hliznitsova",
+  "photo_pos": "center 40%"
+ }
+]
