@@ -1,0 +1,123 @@
+[
+ {
+  "layout": "titular",
+  "trend": "Copa Argentina 2027 ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Ayer el sorteo: 64 equipos, mata-mata</span>",
+  "bigword": "COPA",
+  "fs": 116,
+  "hook": "Partido único:<br><em>no hay revancha</em>",
+  "punch": "En el reparto tampoco. Con <b>distri</b> cada pedido sale con ruta, stock y cobro bajo&nbsp;control.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "AC/DC",
+   "title": "Back In Black",
+   "why": "Audio que está despegando en Reels: el riff de salida a la cancha, energía de equipo que va a ganar (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-23/fotos/foto1.jpg",
+  "credit": "Eduard Delputte",
+  "photo_pos": "center",
+  "veil": 0.75
+ },
+ {
+  "layout": "encuesta",
+  "trend": "#BuenMiercoles 🎄",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Miércoles 23: mañana es Nochebuena</span>",
+  "fs": 96,
+  "hook": "¿Cómo llegás<br>al <em>24</em>?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Si tu WhatsApp explota en las fiestas, con <b>apiwapp</b> responde y toma pedidos solo&nbsp;🤖",
+  "product": "apiwapp",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cómo llegás a Nochebuena?",
+   "options": [
+    "Todo listo 😎",
+    "A las corridas 🏃",
+    "¿Ya es mañana? 😱"
+   ]
+  },
+  "music": {
+   "artist": "Andy Williams",
+   "title": "It's the Most Wonderful Time of the Year",
+   "why": "Top 2 de audios en Reels esta semana: clima de fiestas y negocio a full (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-23/fotos/foto2.jpg",
+  "credit": "Vincent Desmares",
+  "photo_pos": "center",
+  "veil": 0.8
+ },
+ {
+  "layout": "dato",
+  "trend": "Calor en Nochebuena 🌩️",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>30°</span>",
+  "nfs": 300,
+  "label": "<span style='display:block;background:#0B171D;color:#7CE395;border-radius:22px;padding:18px 26px;font-size:38px'>y tormentas<br>para el 24 🌩️</span>",
+  "fs": 92,
+  "hook": "El clima no avisa, <em style=\"color:#0B171D\">tu campo sí</em>",
+  "punch": "Con <b style=\"color:#0B171D\">agro</b> registrás lluvias, labores y gastos por lote desde el celu.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Justice, Tame Impala, SZA y King Gizzard",
+   "title": "Flower In A Hurricane",
+   "why": "Entre los más usados de la semana en Reels y, literal, una flor en el huracán: el campo que aguanta la tormenta (desde el drop)."
+  },
+  "photo": "historias-tendencias/2026-12-23/fotos/foto3.jpg",
+  "credit": "Gaspar Uhas",
+  "photo_pos": "center 30%"
+ },
+ {
+  "layout": "tweet",
+  "trend": "It's coming 🎬",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>X explotó de trailers y teasers</span>",
+  "time": "08:45 · 23 dic. 2026",
+  "fs": 58,
+  "hook": "Todos esperando un trailer 🍿 ¿Y el estreno de la app de tu negocio para cuándo?",
+  "punch": "Diseñamos y desarrollamos <b>tu app a medida</b>: de la idea al estreno en las tiendas.",
+  "product": "Apps a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Vagda Music",
+   "title": "Avengers: Doomsday Theme",
+   "why": "El audio de moda para anuncios y revelaciones épicas: ideal para un 'se viene' (desde el crescendo)."
+  },
+  "photo": "historias-tendencias/2026-12-23/fotos/foto4.jpg",
+  "credit": "Rafi Mohammed",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "meme",
+  "trend": "Nochebuena 🎁",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Última vuelta de regalos</span>",
+  "fs": 82,
+  "hook": "Regalos de último momento: <em>¿shopping u online?</em>",
+  "rows": [
+   {
+    "label": "Shopping lleno<br>el 23 a las 19 hs",
+    "value": "🥵",
+    "hot": true
+   },
+   {
+    "label": "Tu tienda online<br>vendiendo 24/7",
+    "value": "😎"
+   }
+  ],
+  "stamp": "Modo Papá Noel 🎅",
+  "punch": "Armamos tu <b>e-commerce</b> a medida para que vendas aunque la persiana esté baja.",
+  "product": "E-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Mariah Carey",
+   "title": "All I Want for Christmas Is You",
+   "why": "N.º 1 en calor de audios de Reels: la lista de deseos que se cumple con un clic (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-23/fotos/foto5.jpg",
+  "credit": "Lara John",
+  "photo_pos": "center",
+  "veil": 0.5
+ }
+]
