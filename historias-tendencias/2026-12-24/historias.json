@@ -1,0 +1,131 @@
+[
+ {
+  "layout": "tweet",
+  "trend": "Nochebuena 🎅",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Hoy trabaja el repartidor del año</span>",
+  "time": "08:45 · 24 dic. 2026",
+  "fs": 60,
+  "hook": "Papá Noel: una sola noche, millones de entregas y cero reclamos 🎁",
+  "punch": "No es magia, es logística. Con <b>distri</b> tus repartos salen con ruta, stock y cobro al&nbsp;día.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Mandy Madison",
+   "title": "Christmas Cheer",
+   "why": "El audio n.º 1 en Reels esta semana: ritmo alegre de reparto a full (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-24/fotos/foto1.jpg",
+  "credit": "Katya Azimova",
+  "photo_pos": "center",
+  "veil": 0.7
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Mesa afuera 🌙",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El debate de cada 24</span>",
+  "fs": 100,
+  "hook": "¿Patio o <em>living</em>?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Si tenés inmobiliaria, que tus clientes encuentren <b>la casa con patio</b> desde el celu. Web + gestión a&nbsp;medida.",
+  "product": "inmobiliaria",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Dónde es la cena de hoy?",
+   "options": [
+    "En el patio 🌙",
+    "Adentro con aire ❄️",
+    "Donde haya lugar 😅"
+   ]
+  },
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "December Lights",
+   "why": "Instrumental cálido que está en el top de Reels: clima de hogar y de casa propia (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-24/fotos/foto2.jpg",
+  "credit": "Alexandr Popadin",
+  "photo_pos": "center",
+  "veil": 0.45
+ },
+ {
+  "layout": "dato",
+  "trend": "Brindis 🥂",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>00:00</span>",
+  "nfs": 250,
+  "label": "",
+  "fs": 88,
+  "hook": "Vos brindás. <em style=\"color:#0B171D\">Tu WhatsApp sigue&nbsp;atendiendo.</em>",
+  "punch": "Con <b style=\"color:#0B171D\">apiwapp</b> + IA tu negocio responde, toma pedidos y agenda solo, aunque sea medianoche.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "JVKE y Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "Uno de los audios más usados de diciembre para historias de crecimiento: tu negocio brillando 24/7 (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-24/fotos/foto3.jpg",
+  "credit": "Laura Peruchi",
+  "photo_pos": "center 40%"
+ },
+ {
+  "layout": "meme",
+  "trend": "Pan dulce 🍞",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>La grieta de cada Navidad</span>",
+  "fs": 82,
+  "hook": "¿Con frutas o <em>sin frutas</em>?",
+  "rows": [
+   {
+    "label": "Software enlatado:<br>viene con todo, lo uses o no",
+    "value": "🍒",
+    "hot": true
+   },
+   {
+    "label": "Software a medida:<br>solo lo que vos querés",
+    "value": "🍫"
+   }
+  ],
+  "stamp": "A tu gusto ✅",
+  "punch": "Como un buen pan dulce: <b>tu sistema a medida</b>, con lo que tu negocio necesita adentro.",
+  "product": "Software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "Hot Cocoa Swing",
+   "why": "El audio de moda para recetas y productos de temporada: tono de vidriera navideña (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-24/fotos/foto4.jpg",
+  "credit": "Jennifer Pallian",
+  "photo_pos": "center 30%",
+  "veil": 0.55
+ },
+ {
+  "layout": "titular",
+  "trend": "Carta a Papá Noel ✉️",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Última chance para pedir</span>",
+  "bigword": "2027",
+  "fs": 96,
+  "hook": "Querido Papá Noel: este año fui un <em>buen negocio</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 380,
+  "punch": "Lo que pidas para 2027: una app, un sistema o <b>automatizar con IA</b>. Lo hacemos&nbsp;realidad.",
+  "product": "Automatización con IA",
+  "cta": "Respondé la cajita 👆",
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Qué le pedís para tu negocio?"
+  },
+  "music": {
+   "artist": "Wham!",
+   "title": "Last Christmas",
+   "why": "Sigue en el top 5 de Reels: habla de que 'este año' sea distinto, justo el deseo para el negocio (estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-24/fotos/foto5.jpg",
+  "credit": "Mariana Rascão",
+  "photo_pos": "center",
+  "veil": 0.75
+ }
+]
