@@ -1,0 +1,123 @@
+[
+ {
+  "layout": "dato",
+  "trend": "Básquet navideño 🏀",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>5</span>",
+  "nfs": 300,
+  "label": "<span style='color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.5)'>partidos<br>en un día</span>",
+  "fs": 84,
+  "hook": "Maratón de básquet: <em style=\"color:#0B171D\">todo se mide en vivo</em>",
+  "punch": "Puntos, rebotes, asistencias… ¿y tus ventas? Con <b style=\"color:#0B171D\">distri</b> ves pedidos, cobros y stock de cada vendedor en tiempo real.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chuck Berry",
+   "title": "Run Rudolph Run",
+   "why": "Audio festivo que sigue en tendencia para clips rápidos: ritmo de contraataque y equipo de ventas a full (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-25/fotos/foto1.jpg",
+  "credit": "Yaya The Creator",
+  "photo_pos": "center 25%"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Cambio de regalos 🎁",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El trámite del 26</span>",
+  "fs": 96,
+  "hook": "¿Te tocó un regalo que <em>no era</em>?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "Si vendés online, que el cliente cambie talle o color <b>en dos clics</b>. Tu e-commerce a medida, con cambios sin&nbsp;filas.",
+  "product": "E-commerce",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Vas a cambiar algún regalo?",
+   "options": [
+    "Sí, el talle 👕",
+    "Me lo quedo 😅",
+    "Lo regalo de nuevo 🎁"
+   ]
+  },
+  "music": {
+   "artist": "Gwen Stefani",
+   "title": "Santa Baby",
+   "why": "Top en Reels para unboxings y regalos: el pedido perfecto, tema de consumo y compras (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-25/fotos/foto2.jpg",
+  "credit": "eskay lim",
+  "photo_pos": "center",
+  "veil": 0.5
+ },
+ {
+  "layout": "meme",
+  "trend": "Sobras de Navidad 🍗",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Menú del 25: lo de anoche</span>",
+  "fs": 82,
+  "hook": "En la heladera sobra.<br><em>En tu depósito, no.</em>",
+  "rows": [
+   {
+    "label": "Comprar a ojo:<br>sobra mercadería y falta plata",
+    "value": "🥴",
+    "hot": true
+   },
+   {
+    "label": "Comprar con datos:<br>stock justo, rotación al día",
+    "value": "📊"
+   }
+  ],
+  "stamp": "Stock justo ✅",
+  "punch": "Las sobras son ricas el 25, no todo el año. Con <b>distri</b> sabés qué reponer y qué está&nbsp;parado.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chris Rea",
+   "title": "Driving Home for Christmas",
+   "why": "Lo usan las marcas en Reels para anunciar reposición de stock: ruta, reparto y depósito (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-25/fotos/foto3.jpg",
+  "credit": "T",
+  "photo_pos": "center 40%",
+  "veil": 0.55
+ },
+ {
+  "layout": "tweet",
+  "trend": "Siesta del 25 😴",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Modo hamaca: activado</span>",
+  "time": "15:30 · 25 dic. 2026",
+  "fs": 60,
+  "hook": "Vos en la hamaca. Tu WhatsApp tomando pedidos",
+  "punch": "Con <b>apiwapp</b> + IA tu negocio responde, cotiza y agenda solo, aunque sea feriado y hora de&nbsp;siesta.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Michael Bublé",
+   "title": "Holly Jolly Christmas",
+   "why": "Clásico en tendencia para clips relajados de fiestas: negocio que fluye sin estrés (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-25/fotos/foto4.jpg",
+  "credit": "Heather Mount",
+  "photo_pos": "center",
+  "veil": 0.7
+ },
+ {
+  "layout": "split",
+  "trend": "Faltan 7 días ⏳",
+  "art": "none",
+  "kicker": "Cuenta regresiva 2027",
+  "fs": 92,
+  "hook": "Cosecha fina en marcha, <em>2027 a la vuelta</em>",
+  "punch": "Lotes, labores, insumos y costos en un solo lugar: con <b>agro</b> planificás la próxima campaña desde el&nbsp;celu.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "AndrisMusic",
+   "title": "Christmas Vibes",
+   "why": "Audio de moda para preparar y organizar las fiestas: clima de cierre de año y planificación (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-25/fotos/foto5.jpg",
+  "credit": "Red Zeppelin",
+  "photo_pos": "center"
+ }
+]
