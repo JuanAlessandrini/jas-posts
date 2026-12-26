@@ -1,0 +1,128 @@
+[
+ {
+  "layout": "tweet",
+  "trend": "Serie de magos 🪄",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Anoche: maratón de hechizos</span>",
+  "time": "09:15 · 26 dic. 2026",
+  "fs": 62,
+  "hook": "Anoche medio país vio magia. Nosotros la programamos 🪄",
+  "punch": "Un WhatsApp que responde, toma pedidos y agenda solo no es un hechizo: es <b>automatización con IA</b> a&nbsp;medida.",
+  "product": "Automatización IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "JVKE & Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "El audio más usado esta semana para historias de origen de negocios y crecimiento: brillo, magia y progreso (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-26/fotos/foto1.jpg",
+  "credit": "Julia Peretiatko",
+  "photo_pos": "center",
+  "veil": 0.45
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Mercado de pases ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Se abrió el libro de pases</span>",
+  "fs": 92,
+  "hook": "Todos buscan refuerzos. <em>¿Y tu equipo?</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 380,
+  "punch": "Con <b>jashr</b> encontrás el talento que tu empresa necesita, filtrado y listo para&nbsp;fichar.",
+  "product": "jashr",
+  "cta": "Respondé en la cajita 👆",
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Qué puesto querés reforzar en 2027?",
+   "options": []
+  },
+  "music": {
+   "artist": "AC/DC",
+   "title": "Back In Black",
+   "why": "Top 10 de Reels esta semana: el riff de 'presentación del refuerzo', energía de equipo que sale a ganar (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-26/fotos/foto2.jpg",
+  "credit": "Eduard Delputte",
+  "photo_pos": "center",
+  "veil": 0.55
+ },
+ {
+  "layout": "dato",
+  "trend": "Turrón de maní 🥜",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.5)'>1°</span>",
+  "nfs": 300,
+  "label": "<span style='background:rgba(255,255,255,.9);padding:6px 16px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;line-height:1.45'>de la mesa dulce:<br>el turrón de maní</span>",
+  "fs": 80,
+  "hook": "¿Y en tu negocio, <em style=\"color:#0B171D\">qué fue lo que más salió?</em>",
+  "punch": "En la mesa manda el turrón. En tu distribuidora, los datos: con <b style=\"color:#0B171D\">distri</b> ves qué voló en las fiestas y qué reponer para Año&nbsp;Nuevo.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Mandy Madison",
+   "title": "Christmas Cheer",
+   "why": "El audio N°1 en Reels esta semana para productos de temporada y ventas de fiestas (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-26/fotos/foto3.jpg",
+  "credit": "Aleix Ventayol",
+  "photo_pos": "center 60%"
+ },
+ {
+  "layout": "meme",
+  "trend": "Tu 2026 mes a mes 📅",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El trend del balance anual</span>",
+  "fs": 80,
+  "hook": "Tu año en fotos ya lo subiste. <em>¿Y en números?</em>",
+  "rows": [
+   {
+    "label": "Balance en el cuaderno:<br>tres planillas y mil dudas",
+    "value": "📒",
+    "hot": true
+   },
+   {
+    "label": "Balance con tablero:<br>ventas, cobros y stock al día",
+    "value": "📊"
+   }
+  ],
+  "stamp": "Listo para 2027 ✅",
+  "punch": "Te armamos el <b>sistema a medida</b> para cerrar el año con datos y no con&nbsp;intuición.",
+  "product": "Software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Pink Floyd",
+   "title": "Time",
+   "why": "En tendencia para el 'antes y ahora' de fin de año: tiempo, balance y progreso (desde las campanas del inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-26/fotos/foto4.jpg",
+  "credit": "Marissa Grootes",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "titular",
+  "trend": "Post-Navidad 💳",
+  "bigword": "BIP BIP",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El día después</span>",
+  "fs": 96,
+  "hook": "La tarjeta sonó más que <em>los villancicos</em>",
+  "sticker_slot": true,
+  "sticker_hint": "¿Cuánto te pasa? 👇",
+  "slot_h": 340,
+  "punch": "Que en 2027 suene tu caja: con un <b>e&#8209;commerce a&nbsp;medida</b> cobrás online las 24&nbsp;hs.",
+  "product": "E-commerce",
+  "cta": "Mové el slider 👆",
+  "sticker": {
+   "type": "slider",
+   "question": "¿Cuánto te dolió el resumen?",
+   "emoji": "💸"
+  },
+  "music": {
+   "artist": "ricothebullyrescue",
+   "title": "audio original (beeps de pago)",
+   "why": "Es el audio viral de '¿a dónde se fue mi plata?' con los pitidos de la tarjeta: calza justo con el chiste y con cobrar online (todo el audio)."
+  },
+  "photo": "historias-tendencias/2026-12-26/fotos/foto5.jpg",
+  "credit": "soap so",
+  "photo_pos": "center",
+  "photo_style": "hero",
+  "veil": 0.7
+ }
+]
