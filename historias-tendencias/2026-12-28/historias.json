@@ -1,0 +1,120 @@
+[
+ {
+  "layout": "tweet",
+  "trend": "Día de los Inocentes 🤡",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Hoy es 28: no te la creas</span>",
+  "time": "08:35 · 28 dic. 2026",
+  "fs": 64,
+  "hook": "La inocentada del año: “el Excel del stock coincide con el depósito” 🤡",
+  "punch": "Que no te la vuelvan a hacer: con <b>distri</b> el stock se actualiza solo con cada venta, compra y&nbsp;devolución.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Wham!",
+   "title": "Last Christmas",
+   "why": "Top 10 de Reels de las fiestas, se usa para el humor de los imprevistos: calza con la inocentada (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-28/fotos/foto1.jpg",
+  "credit": "루리 이",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Magia en series 🪄",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El sombrero está eligiendo casa</span>",
+  "fs": 90,
+  "hook": "Si tu negocio tuviera <em>un solo hechizo</em>, ¿cuál pedirías?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>Spoiler: no es magia, es <b>software a&nbsp;medida</b>. Votá y te contamos cómo lo hacemos realidad.</span>",
+  "product": "Software a medida",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Qué hechizo le falta a tu negocio?",
+   "options": [
+    "Stock que cuadre",
+    "Cobros al día",
+    "WhatsApp que responda",
+    "Turnos que se den solos"
+   ]
+  },
+  "music": {
+   "artist": "Peaceful Reveries",
+   "title": "December Magic",
+   "why": "Audio en alza de diciembre (195K Reels), recomendado para presentar productos: 'magia' literal y clima de revelación (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2026-12-28/fotos/foto2.jpg",
+  "credit": "Michael Starkie",
+  "photo_pos": "center",
+  "veil": 0.8
+ },
+ {
+  "layout": "titular",
+  "trend": "#BuenLunes ☕",
+  "bigword": "LUNES",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El último lunes del 2026</span>",
+  "fs": 96,
+  "hook": "Que sea el último lunes <em>haciendo todo a mano</em>",
+  "sticker_slot": true,
+  "sticker_hint": "Contanos 👇",
+  "slot_h": 330,
+  "punch": "Decinos qué tarea te come el día y te mostramos cómo la <b>automatizamos con&nbsp;IA</b>.",
+  "product": "Automatización con IA",
+  "cta": "Respondé la cajita 👆",
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Qué tarea no querés hacer más en 2027?"
+  },
+  "music": {
+   "artist": "SOFY",
+   "title": "Superfriend",
+   "why": "Es el audio del formato 'recap' de fin de año, una victoria por página: cierre de año y ganas de ir por más (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-28/fotos/foto3.jpg",
+  "credit": "Toa Heftiba",
+  "photo_pos": "center 30%",
+  "photo_style": "hero",
+  "veil": 0.75
+ },
+ {
+  "layout": "dato",
+  "trend": "Finde largo 🥂",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>72 hs</span>",
+  "nfs": 230,
+  "label": "",
+  "fs": 74,
+  "hook": "de finde largo por Año Nuevo. <em style=\"color:#0B171D\">¿Tu negocio también cierra?</em>",
+  "punch": "Con un <b style=\"color:#0B171D\">e&#8209;commerce a&nbsp;medida</b> vendés, cobrás y armás pedidos mientras vos estás en la pile.",
+  "product": "E-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chris Rea",
+   "title": "Driving Home for Christmas",
+   "why": "En alza estas semanas para 'cerrar la oficina' y la última entrega del año: el negocio sigue andando aunque te vayas (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-28/fotos/foto4.jpg",
+  "credit": "atman studios",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Fútbol de fiestas ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Partido cada 3 días en Inglaterra</span>",
+  "fs": 94,
+  "hook": "Con tantos partidos, gana el que tiene <em>buen banco</em>",
+  "punch": "¿Y el banco de tu empresa? Con <b>jashr</b> encontrás y evaluás a la persona justa antes de que la necesites.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Brenda Lee",
+   "title": "Rockin' Around the Christmas Tree",
+   "why": "Uno de los audios más usados de las fiestas (~2M Reels): ritmo arriba, festejo de equipo y energía para arrancar (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-28/fotos/foto5.jpg",
+  "credit": "Markus Spiske",
+  "photo_pos": "center 70%"
+ }
+]
