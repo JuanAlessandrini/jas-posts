@@ -1,0 +1,121 @@
+[
+ {
+  "layout": "dato",
+  "trend": "Calor de fin de año 🥵",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>40°</span>",
+  "nfs": 300,
+  "label": "",
+  "fs": 76,
+  "hook": "antes de Año Nuevo. <em style=\"color:#0B171D\">Todos piden hielo y bebida a la vez.</em>",
+  "punch": "Lo único que se derrite es el hielo: con <b style=\"color:#0B171D\">distri</b> tus pedidos, el stock y el reparto quedan bajo&nbsp;control.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Sia",
+   "title": "Snowman",
+   "why": "N.º 1 de audios en Reels esta semana; el estribillo pide 'no derretirse': justo el chiste del stock que no se derrite con el calor (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-29/fotos/foto1.jpg",
+  "credit": "Valentin",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Premios del fútbol 🏆",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Anoche premiaron a los mejores del año</span>",
+  "fs": 92,
+  "hook": "¿Y quién es el <em>MVP</em> de tu negocio?",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>¿Te falta otro crack para 2027? Con <b>jashr</b> lo encontrás y lo evaluás antes del primer&nbsp;partido.</span>",
+  "product": "jashr",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Quién es el MVP de tu negocio?",
+   "options": [
+    "El de ventas",
+    "El del depósito",
+    "El que atiende",
+    "El mate 🧉"
+   ]
+  },
+  "music": {
+   "artist": "AC/DC",
+   "title": "Back In Black",
+   "why": "En tendencia para 'entradas impactantes' y revelar logros: clima de premiación y de equipo ganador (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-29/fotos/foto2.jpg",
+  "credit": "Ezequiel Garrido",
+  "photo_pos": "center 70%",
+  "veil": 0.7
+ },
+ {
+  "layout": "titular",
+  "trend": "#Recalentado 🍚",
+  "bigword": "SOBRAS",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Semana de comer lo que quedó de Navidad</span>",
+  "fs": 92,
+  "hook": "El recalentado va bien en la mesa, <em>no en tu sistema</em>",
+  "sticker_slot": true,
+  "sticker_hint": "¿Cuánto te pasa? 👇",
+  "slot_h": 300,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>No arranques 2027 con el Excel de 2019 recalentado: te armamos <b>software a&nbsp;medida</b>.</span>",
+  "product": "Software a medida",
+  "cta": "Mové el slider 👆",
+  "sticker": {
+   "type": "slider",
+   "question": "¿Cuánto Excel recalentado usás?",
+   "emoji": "🍚"
+  },
+  "music": {
+   "artist": "Kelly Clarkson",
+   "title": "Underneath the Tree",
+   "why": "Se usa esta semana para memes laborales de fin de año: humor de oficina en fiestas, como el Excel que se recalienta (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-29/fotos/foto3.jpg",
+  "credit": "Ivett M",
+  "photo_pos": "center",
+  "photo_style": "full",
+  "veil": 0.35
+ },
+ {
+  "layout": "tweet",
+  "trend": "#BuenMartes ✨",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Último martes del año</span>",
+  "time": "08:35 · 29 dic. 2026",
+  "fs": 60,
+  "hook": "Mandarle “¡felices fiestas!” uno por uno a 800 clientes no es un buen martes 😅",
+  "punch": "Con <b>apiwapp</b> saludás, recordás pagos y respondés por WhatsApp a todos a la vez, con el nombre de cada&nbsp;uno.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "JVKE & Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "El audio N.º 1 de Reels del mes para historias de negocios y crecimiento: tono positivo de cierre de año (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-29/fotos/foto4.jpg",
+  "credit": "Matúš Gocman",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Celulares nuevos 📱",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Bajan precios y se filtra el plegable</span>",
+  "fs": 92,
+  "hook": "Tus clientes estrenan celu. <em>¿Tu negocio está adentro?</em>",
+  "punch": "Te hacemos la <b>app a medida</b> para que te pidan, paguen y vuelvan desde la palma de la&nbsp;mano.",
+  "product": "Apps a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Training Season",
+   "why": "En alza en Reels para detrás de escena e hitos de marca: energía de lanzamiento, ideal para 'tu app sale a la cancha' (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-29/fotos/foto5.jpg",
+  "credit": "Kevin Grieve",
+  "photo_pos": "center 40%"
+ }
+]
