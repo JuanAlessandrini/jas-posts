@@ -1,0 +1,122 @@
+[
+ {
+  "layout": "titular",
+  "trend": "#30D · Previa del 31 🥂",
+  "bigword": "ÚLTIMO",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Compras de último momento</span>",
+  "fs": 104,
+  "hook": "El 31 todos compran <em>a último momento</em> 🥂",
+  "punch": "Que te encuentren abierto: te armamos el <b>e&#8209;commerce</b> que vende mientras vos&nbsp;brindás.",
+  "product": "E-commerce",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Ariana Grande",
+   "title": "Santa Tell Me",
+   "why": "Top de audios en Reels esta semana para cuentas regresivas y teasers de compras de temporada: justo la previa del 31 (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-30/fotos/foto1.jpg",
+  "credit": "Nathan Blackaby",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "encuesta",
+  "trend": "Propósitos 2027 ✍️",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Se viene la lista de propósitos</span>",
+  "fs": 92,
+  "hook": "<span style='background:rgba(11,23,29,.78);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 16px;border-radius:16px;line-height:1.12'>¿Cuál es el <em>propósito 2027</em> de tu negocio?</span>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>Si ganó «automatizar», ese lo tachamos juntos: <b>IA y automatización</b> a&nbsp;medida.</span>",
+  "product": "Automatización con IA",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Tu propósito 2027 para el negocio?",
+   "options": [
+    "Vender más 📈",
+    "Ordenar el stock 📦",
+    "Automatizar 🤖",
+    "Vacaciones 😎"
+   ]
+  },
+  "music": {
+   "artist": "Andy Williams",
+   "title": "It's the Most Wonderful Time of the Year",
+   "why": "En tendencia para reveals de antes/después: el clima de 'año nuevo, negocio nuevo' (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-30/fotos/foto2.jpg",
+  "credit": "Tim Mossholder",
+  "photo_pos": "center 35%",
+  "veil": 0.7
+ },
+ {
+  "layout": "meme",
+  "trend": "Mercado de pases ⚽",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Los clubes arman el plantel 2027</span>",
+  "fs": 84,
+  "hook": "Todos buscan refuerzos. <em>¿Y tu equipo?</em>",
+  "rows": [
+   {
+    "label": "El club busca",
+    "value": "un 9 ⚽"
+   },
+   {
+    "label": "Tu pyme busca",
+    "value": "un crack",
+    "hot": true
+   }
+  ],
+  "stamp": "Fichalo con jashr ✍️",
+  "punch": "Con <b>jashr</b> publicás la búsqueda, filtrás CVs y evaluás antes de firmar el&nbsp;contrato.",
+  "product": "jashr",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Madonna",
+   "title": "Vogue",
+   "why": "Top 5 en Reels este mes para transiciones con actitud: 'strike a pose' como la foto de presentación del refuerzo nuevo (desde 'Strike a pose')."
+  },
+  "photo": "historias-tendencias/2026-12-30/fotos/foto3.jpg",
+  "credit": "Wesley Fávero",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "dato",
+  "trend": "Dakar 2027 🏁",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>7.684</span>",
+  "nfs": 250,
+  "label": "<span style='color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.45)'>km</span>",
+  "fs": 72,
+  "hook": "de ruta y cada equipo sabe <em style=\"color:#0B171D\">dónde está su auto.</em>",
+  "punch": "¿Sabés por dónde anda tu reparto? Con <b style=\"color:#0B171D\">distri</b> armás hojas de ruta y seguís cada&nbsp;entrega.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Chuck Berry",
+   "title": "Run Rudolph Run",
+   "why": "En tendencia para montajes rápidos y con energía: ritmo de ruta, reparto y 'llegar a tiempo' (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2026-12-30/fotos/foto4.jpg",
+  "credit": "Jack Delulio",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "tweet",
+  "trend": "Balance del año 📊",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Todos comparten su resumen 2026</span>",
+  "time": "08:35 · 30 dic. 2026",
+  "fs": 58,
+  "hook": "Sabés tu canción más escuchada del 2026, pero no tu producto más vendido 😅",
+  "punch": "Con un <b>tablero a medida</b> ves ventas, clientes y márgenes en tiempo real. Arrancá 2027 con&nbsp;datos.",
+  "product": "Software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "JVKE & Forrest Frank",
+   "title": "SHINE YOUR LIGHT",
+   "why": "El audio más usado del mes para historias de negocio y crecimiento: tono de balance positivo y de arrancar el año con todo (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-30/fotos/foto5.jpg",
+  "credit": "Jakub Żerdzicki",
+  "photo_pos": "center"
+ }
+]
