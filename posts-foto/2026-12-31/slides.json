@@ -1,0 +1,38 @@
+[
+ {
+  "tag": "Negocios",
+  "photo": "foto1.jpg",
+  "credit": "Jason Leung",
+  "kicker": "Argentina · Balance 2026",
+  "title": "El <em>dólar</em> cerró 2026 muy por debajo de la inflación",
+  "desc": "El oficial subió <b>12% en el año</b>, contra una inflación cercana al 30%. El mayorista terminó en $1.630 y el riesgo país en 810 puntos.",
+  "src": "Infobae"
+ },
+ {
+  "tag": "Negocios",
+  "photo": "foto2.jpg",
+  "credit": "Harisankar",
+  "kicker": "Energía · Inversiones",
+  "title": "Grupo Corven invierte <em>u$s 24 millones</em> en dos parques solares",
+  "desc": "Habilitó parques en Corrientes y Firmat (Santa Fe). Ya suma <b>13 parques en 5 provincias</b> y apunta a 1 GW hacia 2030.",
+  "src": "El Cronista"
+ },
+ {
+  "tag": "Tecnología",
+  "photo": "foto3.jpg",
+  "credit": "FlyD",
+  "kicker": "Ciberseguridad",
+  "title": "Ataques a bancos de Asia: <em>u$s 20 millones</em> en transferencias",
+  "desc": "Cuatro bancos sufrieron ciberataques en 2026 y ya hay <b>límites y demoras</b> para transferir a cuentas nuevas. Una alerta para cualquier negocio.",
+  "src": "CNBC"
+ },
+ {
+  "tag": "Tecnología",
+  "photo": "foto4.jpg",
+  "credit": "Tyler",
+  "kicker": "IA · Seguridad",
+  "title": "Tras el robo de código de Gemini, Anthropic <em>frenó</em> otro ataque",
+  "desc": "Google confirmó que le robaron código de <b>dos modelos de IA</b>. Anthropic detectó intentos similares y, según una fuente, no le robaron nada.",
+  "src": "Reuters"
+ }
+]
