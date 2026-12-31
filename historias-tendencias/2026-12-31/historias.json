@@ -1,0 +1,124 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Cábalas del 31 🍇",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Valija, lentejas, 12 uvas…</span>",
+  "fs": 90,
+  "hook": "<span style='background:rgba(11,23,29,.78);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 16px;border-radius:16px;line-height:1.12'>¿Cuál es tu <em>cábala</em> para vender más en&nbsp;2027?</span>",
+  "sticker_slot": true,
+  "sticker_hint": "Votá acá 👇",
+  "slot_h": 380,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>Las cábalas ayudan. Los datos, más: con <b>distri</b> sabés qué se vende, a quién y&nbsp;cuándo.</span>",
+  "product": "distri",
+  "cta": "Votá en la encuesta 👆",
+  "sticker": {
+   "type": "encuesta",
+   "question": "¿Cuál es tu cábala del 31?",
+   "options": [
+    "Valija 🧳",
+    "Lentejas 🥣",
+    "12 uvas 🍇",
+    "Ninguna: datos 📊"
+   ]
+  },
+  "music": {
+   "artist": "Kool & The Gang",
+   "title": "Celebration",
+   "why": "En tendencia esta semana para festejar logros y balances del año: brindis por un 2027 con más ventas (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-31/fotos/foto1.jpg",
+  "credit": "Ilyuza Mingazova",
+  "photo_pos": "center",
+  "veil": 0.6
+ },
+ {
+  "layout": "tweet",
+  "trend": "Kiribati ya en 2027 🎆",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El primer país en recibir el año</span>",
+  "time": "08:35 · 31 dic. 2026",
+  "fs": 60,
+  "hook": "En Kiribati ya es 2027 y tu sistema de gestión sigue en el 2012 😅",
+  "punch": "Pasate al año nuevo de verdad: <b>software a medida</b>, en la nube y desde el celular.",
+  "product": "Software a medida",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "ABBA",
+   "title": "Happy New Year",
+   "why": "El audio de moda para despedir 2026 y darle la bienvenida a 2027: año nuevo, sistema nuevo (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-31/fotos/foto2.jpg",
+  "credit": "Kristian Løvstad",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "dato",
+  "trend": "Clima de Año Nuevo 🧥",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>26°</span>",
+  "nfs": 300,
+  "label": "<span style='color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.45)'>de máxima<br>para el brindis</span>",
+  "fs": 70,
+  "hook": "Tormenta el 30, brindis fresco el 31: <em style=\"color:#0B171D\">el clima cambia sin avisar.</em>",
+  "punch": "En el campo no podés adivinar: con <b style=\"color:#0B171D\">agro</b> registrás lluvias por lote y planificás cada&nbsp;labor.",
+  "product": "agro",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Fleetwood Mac",
+   "title": "Dreams",
+   "why": "Tendencia en Reels esta semana; su 'thunder only happens when it's raining' calza justo con lluvias y campo (desde el primer estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-31/fotos/foto3.jpg",
+  "credit": "Dave Hoefler",
+  "photo_pos": "center 30%"
+ },
+ {
+  "layout": "meme",
+  "trend": "¿Qué abre el 1°? 🔒",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Todos buscan qué está abierto</span>",
+  "fs": 84,
+  "hook": "1° de enero: ¿quién te <em>atiende</em> los mensajes?",
+  "rows": [
+   {
+    "label": "Tu local el 1°",
+    "value": "Cerrado 🔒"
+   },
+   {
+    "label": "Tu WhatsApp con apiwapp",
+    "value": "24/7",
+    "hot": true
+   }
+  ],
+  "stamp": "Responde solo 🤖",
+  "punch": "Con <b>apiwapp</b> tu WhatsApp da horarios, toma pedidos y agenda turnos mientras vos&nbsp;descansás.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Training Season (Live from the Royal Albert Hall)",
+   "why": "En tendencia para detrás de escena e hitos de marca: energía de equipo que no para, ni en feriado (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-31/fotos/foto4.jpg",
+  "credit": "Raaggee Singh",
+  "photo_pos": "center",
+  "veil": 0.45
+ },
+ {
+  "layout": "titular",
+  "trend": "Temporada verano 🏖️",
+  "bigword": "VERANO",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Arranca la temporada en la costa</span>",
+  "fs": 100,
+  "hook": "Todos buscan dónde <em>alquilar</em> este verano 🏖️",
+  "punch": "Con <b>JAS Inmobiliaria</b> publicás, respondés consultas y cerrás reservas sin perder ni un&nbsp;contacto.",
+  "product": "JAS Inmobiliaria",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Justin Timberlake",
+   "title": "Summer Love",
+   "why": "En tendencia para momentos de logro como recibir las llaves: ideal para alquileres de verano (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2026-12-31/fotos/foto5.jpg",
+  "credit": "Camila Franco",
+  "photo_pos": "center",
+  "veil": 0.7
+ }
+]
