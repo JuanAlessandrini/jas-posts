@@ -1,0 +1,118 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Feliz 2027 🎆",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Primer día del año</span>",
+  "fs": 92,
+  "hook": "<span style='background:rgba(11,23,29,.78);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 16px;border-radius:16px;line-height:1.12'>¡Feliz 2027! ¿Qué le pedís a tu <em>negocio</em> este&nbsp;año?</span>",
+  "sticker_slot": true,
+  "sticker_hint": "<span style='background:rgba(11,23,29,.85);padding:8px 18px;border-radius:14px'>Contanos 👇</span>",
+  "slot_h": 380,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>Lo que escribas lo podemos hacer realidad: <b>apps, e-commerce y automatización con IA</b> a&nbsp;medida.</span>",
+  "product": "Software a medida",
+  "cta": "Respondé en la cajita 👆",
+  "sticker": {
+   "type": "pregunta",
+   "question": "¿Qué le pedís a tu negocio en 2027?",
+   "options": []
+  },
+  "music": {
+   "artist": "Daryl Hall & John Oates",
+   "title": "You Make My Dreams (Come True)",
+   "why": "Sonido de moda en Reels (casi 1 M de videos): deseos de año nuevo que se vuelven objetivos cumplidos (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-01/fotos/foto1.jpg",
+  "credit": "Sapan Patel",
+  "photo_pos": "center",
+  "veil": 0.5
+ },
+ {
+  "layout": "tweet",
+  "trend": "Chau 2026 👋",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Todos despiden el año</span>",
+  "time": "08:35 · 1 ene. 2027",
+  "fs": 60,
+  "hook": "Chau 2026 👋 Y chau a las planillas que se rompían cada fin de mes 📄🔥",
+  "punch": "En 2027 automatizá lo repetitivo con <b>IA y software a medida</b>, hecho en Villa María.",
+  "product": "Automatización con IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Zhenl",
+   "title": "Beautifully Unfinished",
+   "why": "Uno de los audios virales del 'recap del 2026', ideal con texto en pantalla: lo que quedó pendiente, este año lo terminamos (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2027-01-01/fotos/foto2.jpg",
+  "credit": "Giuseppe Famiani",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "dato",
+  "trend": "202six → 202seven 🤙",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>24/7</span>",
+  "nfs": 250,
+  "label": "<span style='color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.45)'>el único<br>“seven” que<br>importa</span>",
+  "fs": 74,
+  "hook": "Chau 202six, hola 202seven 🤙 <em style=\"color:#0B171D\">Que tu negocio atienda 24/7.</em>",
+  "punch": "Con <b style=\"color:#0B171D\">apiwapp</b> tu WhatsApp responde, toma pedidos y agenda turnos solo, hasta el 1° de&nbsp;enero.",
+  "product": "apiwapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Elenco de Rent",
+   "title": "Seasons of Love",
+   "why": "Viral en TikTok para contar el año en números ('525.600 minutos'): cada uno de esos minutos, atendido con apiwapp (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-01/fotos/foto3.jpg",
+  "credit": "Matthew Landers",
+  "photo_pos": "center 30%"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Fernet 🧊",
+  "kicker": "El clásico del brindis cordobés",
+  "fs": 96,
+  "hook": "¿Alcanzó el <em>fernet</em> para el brindis? 🧊",
+  "punch": "Que a tus clientes no les falte nada: con <b>distri</b> tus vendedores ven qué reponer en cada almacén, al&nbsp;toque.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Commodores",
+   "title": "Easy",
+   "why": "En tendencia en Reels para videos de procesos tranquilos: reponer y vender se vuelve 'easy like Sunday morning' (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-01/fotos/foto4.jpg",
+  "credit": "Qasim Malick",
+  "photo_pos": "center 40%"
+ },
+ {
+  "layout": "meme",
+  "trend": "Brindemos 🥂",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>El brindis del 2027</span>",
+  "fs": 86,
+  "hook": "Brindo por un 2027 con <em>mucha salud</em>… y la agenda llena 🥂",
+  "rows": [
+   {
+    "label": "El brindis de siempre",
+    "value": "Salud 🥂"
+   },
+   {
+    "label": "El brindis con medapp",
+    "value": "Turnos ✅",
+    "hot": true
+   }
+  ],
+  "stamp": "Menos ausentes 📅",
+  "punch": "Con <b>medapp</b> tu consultorio confirma turnos por WhatsApp y maneja las historias clínicas desde el&nbsp;celu.",
+  "product": "medapp",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Layup",
+   "title": "Who You Share It With",
+   "why": "El audio de Reels para posteos de agradecimiento (1,1 M de videos): brindar con tu equipo por los logros compartidos (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-01/fotos/foto5.jpg",
+  "credit": "Yogesh Pedamkar",
+  "photo_pos": "center",
+  "veil": 0.5
+ }
+]
