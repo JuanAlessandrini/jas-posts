@@ -1,0 +1,121 @@
+[
+ {
+  "layout": "encuesta",
+  "trend": "Primer finde largo 🏖️",
+  "fs": 78,
+  "hook": "<span style='background:rgba(11,23,29,.78);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 16px;border-radius:16px;line-height:1.12'>Primer finde largo 🏖️ ¿Cuántos <em>más</em> trae 2027?</span>",
+  "sticker_slot": true,
+  "sticker_hint": "<span style='background:rgba(11,23,29,.85);padding:8px 18px;border-radius:14px'>Adiviná acá 👇</span>",
+  "slot_h": 360,
+  "punch": "<span style='background:rgba(11,23,29,.82);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:4px 14px;border-radius:12px;line-height:1.45'>Vos descansá: con <b>apiwapp</b> tu WhatsApp atiende y toma pedidos aunque sea&nbsp;feriado.</span>",
+  "product": "apiwapp",
+  "cta": "Respondé el quiz 👆",
+  "sticker": {
+   "type": "quiz",
+   "question": "¿Cuántos findes largos trae 2027?",
+   "options": [
+    "6",
+    "8",
+    "10"
+   ],
+   "correct": "8"
+  },
+  "music": {
+   "artist": "Djo",
+   "title": "End of Beginning",
+   "why": "En tendencia en Reels para los recaps y arranques de año: es el comienzo de un año de negocios (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-02/fotos/foto1.jpg",
+  "credit": "Annie Spratt",
+  "photo_pos": "center",
+  "veil": 0.45
+ },
+ {
+  "layout": "tweet",
+  "trend": "Calor 🥵",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Sábado a 31° y subiendo</span>",
+  "time": "08:35 · 2 ene. 2027",
+  "fs": 60,
+  "hook": "31° y subiendo 🥵 Todo se derrite… menos un stock bien controlado 🍦",
+  "punch": "Con <b>distri</b> sabés en tiempo real qué hay en el depósito y qué reponer, aunque haga 40°.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Ella Langley",
+   "title": "Choosin' Texas",
+   "why": "Sonido en alza en Reels para destacar negocios locales, con clima de verano caluroso (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-02/fotos/foto2.jpg",
+  "credit": "An Shved",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "dato",
+  "trend": "Dakar 2027 🏁",
+  "number": "<span style='color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)'>7.684</span>",
+  "nfs": 200,
+  "label": "<span style='color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.45)'>km de<br>ruta</span>",
+  "fs": 72,
+  "hook": "Se viene el Dakar 🏁 <em style=\"color:#0B171D\">Nadie sale a la ruta sin navegación.</em>",
+  "punch": "Tus vendedores tampoco: con <b style=\"color:#0B171D\">distri</b> siguen su hoja de ruta, cargan pedidos y vos los ves en el&nbsp;mapa.",
+  "product": "distri",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "AC/DC",
+   "title": "Back In Black",
+   "why": "Top de audios de Reels esta semana: energía de motor y de volver al ruedo con todo (desde el riff inicial)."
+  },
+  "photo": "historias-tendencias/2027-01-02/fotos/foto3.jpg",
+  "credit": "rishi",
+  "photo_pos": "center 60%"
+ },
+ {
+  "layout": "meme",
+  "trend": "Propósitos 2027 💪",
+  "kicker": "<span style='background:rgba(11,23,29,.8);padding:8px 18px;border-radius:14px'>Día 2 del año</span>",
+  "fs": 84,
+  "hook": "¿Los propósitos de año nuevo <em>siguen en pie</em>? 💪",
+  "rows": [
+   {
+    "label": "Propósito a pulmón",
+    "value": "2 sem.",
+    "hot": true
+   },
+   {
+    "label": "Proceso automatizado",
+    "value": "365 días"
+   }
+  ],
+  "stamp": "Sin fuerza de voluntad 🤖",
+  "punch": "Automatizá con <b>IA</b> lo que siempre dejás para el lunes: reportes, facturas y recordatorios.",
+  "product": "Automatización con IA",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Dua Lipa",
+   "title": "Training Season (Live from the Royal Albert Hall)",
+   "why": "En tendencia en Reels para hitos de marca: arrancó la 'temporada de entrenamiento' de tu negocio (desde el estribillo)."
+  },
+  "photo": "historias-tendencias/2027-01-02/fotos/foto4.jpg",
+  "credit": "Omar Ramadan",
+  "photo_pos": "center"
+ },
+ {
+  "layout": "split",
+  "art": "none",
+  "trend": "Verano 2027 ☀️",
+  "kicker": "Temporada de alquileres",
+  "fs": 88,
+  "hook": "¿Tu inmobiliaria contesta <em>a tiempo</em> en plena temporada? 🏠",
+  "punch": "Con <b>JAS Inmobiliaria</b> publicás propiedades y manejás reservas de verano y contratos en un solo&nbsp;lugar.",
+  "product": "JAS Inmobiliaria",
+  "cta": "Escribinos 👉 353-4764036",
+  "music": {
+   "artist": "Auni",
+   "title": "Twinkling Lights (Reimagined)",
+   "why": "Audio en tendencia para mostrar productos y locales con calma: ideal para recorrer propiedades (desde el inicio)."
+  },
+  "photo": "historias-tendencias/2027-01-02/fotos/foto5.jpg",
+  "credit": "Daniel Begel",
+  "photo_pos": "center 70%"
+ }
+]
